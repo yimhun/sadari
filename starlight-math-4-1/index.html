@@ -2381,7 +2381,10 @@ function checkStickers() {
   });
   if (got.length) {
     const last = got[got.length - 1];
-    toast('반짝이 스티커 「' + last.name + '」을(를) 모았어요!');
+    const snm = String(last.name || '');
+    const sl = snm.charCodeAt(snm.length - 1);
+    const josa = (sl >= 0xAC00 && sl <= 0xD7A3) ? (((sl - 0xAC00) % 28) ? '을' : '를') : '을';
+    toast('반짝이 스티커 「' + snm + '」' + josa + ' 모았어요!');
     sparkle(14, last.id === 'bigstar' || last.id === 'moon');
   }
   return got;
