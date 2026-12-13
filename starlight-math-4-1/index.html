@@ -2382,9 +2382,7 @@ function checkStickers() {
   if (got.length) {
     const last = got[got.length - 1];
     const snm = String(last.name || '');
-    const sl = snm.charCodeAt(snm.length - 1);
-    const josa = (sl >= 0xAC00 && sl <= 0xD7A3) ? (((sl - 0xAC00) % 28) ? '을' : '를') : '을';
-    toast('반짝이 스티커 「' + snm + '」' + josa + ' 모았어요!');
+    toast('반짝이 스티커 「' + snm + '」' + josa(snm, '을', '를') + ' 모았어요!');
     sparkle(14, last.id === 'bigstar' || last.id === 'moon');
   }
   return got;
@@ -2392,6 +2390,13 @@ function checkStickers() {
 
 /* ---------- 효과 ---------- */
 let toastT = null;
+/* 받침 유무에 맞는 조사 (a: 받침 있을 때, b: 없을 때) */
+function josa(word, a, b) {
+  const s = String(word || '');
+  const c = s.charCodeAt(s.length - 1);
+  if (!(c >= 0xAC00 && c <= 0xD7A3)) return a;
+  return ((c - 0xAC00) % 28) ? a : b;
+}
 function toast(msg) {
   const t = $('#toast');
   if (!t) return;
@@ -3265,7 +3270,7 @@ document.addEventListener('click', (ev) => {
     if (!it || owned(it.id) || coin() < it.price) return;
     addCoin(-it.price);
     LS.set('own.' + it.id, 1);
-    toast('「' + it.name + '」을(를) 샀어요!');
+    toast('「' + it.name + '」' + josa(it.name, '을', '를') + ' 샀어요!');
     sparkle(10);
     checkStickers();
     render(); return;
