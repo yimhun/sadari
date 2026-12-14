@@ -639,6 +639,13 @@ const ART = (() => {
         <path d="M40 22 q10 -6 20 0" stroke="#fff" stroke-width="2.4" fill="none" opacity=".9"/>
         <path d="M30 40 v16 M70 40 v16" stroke="#e3a7c4" stroke-width="5" stroke-linecap="round"/></svg>`,
       /* --- 새 가구 --- */
+      cushion: `<svg viewBox="0 0 100 80"><ellipse cx="50" cy="70" rx="34" ry="5" fill="#6b4fa8" opacity=".16"/>
+        <path d="M14 46 q0 -22 36 -22 q36 0 36 22 q0 18 -36 18 q-36 0 -36 -18 z" fill="#ffd6e8" stroke="#f5a9c9" stroke-width="2.4"/>
+        <path d="M18 44 q32 -14 64 0" stroke="#fff" stroke-width="2.6" fill="none" opacity=".75"/>
+        <path d="M50 26 v34" stroke="#ffb8d8" stroke-width="1.6" opacity=".7"/>
+        <circle cx="50" cy="43" r="4.4" fill="#ffe08a" stroke="#e0a52e" stroke-width="1.4"/>
+        <path d="M22 56 q28 10 56 0" stroke="#f5a9c9" stroke-width="1.6" fill="none" opacity=".6"/>
+        <circle cx="30" cy="36" r="2.6" fill="#fff" opacity=".8"/></svg>`,
       shelf: `<svg viewBox="0 0 100 100"><ellipse cx="50" cy="96" rx="28" ry="4" fill="#6b4fa8" opacity=".16"/>
         <path d="M14 12 h72 v82 h-72 z" fill="#f6e2cd" stroke="#d7b18c" stroke-width="2" rx="4"/>
         <path d="M14 38 h72 M14 64 h72 M14 90 h72" stroke="#d7b18c" stroke-width="2.4"/>
@@ -1621,6 +1628,7 @@ const ITEMS = [
   A('halo', '반짝 후광', 130, '머리 위에 빛'),
   A('scepter', '은하 지휘봉', 150, '은하수를 담은 홀'),
   /* 가구 */
+  F('cushion', '마카롱 방석', 15, '말랑 방석', 34, 66, 16),
   F('plant', '구름 화분', 25, '꽃 한 송이', 4, 70, 14),
   F('rug', '무지개 러그', 45, '바닥에 깔아요', 28, 64, 40),
   F('stool', '마카롱 스툴', 30, '말랑 의자', 42, 64, 14),
