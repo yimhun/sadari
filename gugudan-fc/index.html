@@ -186,14 +186,14 @@ p{margin:0}
   10%{transform:translate(-2px,1px) rotate(-.2deg)}25%{transform:translate(3px,-2px)}
   45%{transform:translate(-3px,2px)}65%{transform:translate(2px,1px)}85%{transform:translate(-1px,-1px)}100%{transform:none}
 }
-.pitch .bg{position:absolute;inset:0;background:url(assets/stadium-pitch.jpg) center/100% 100% no-repeat}
+.pitch .bg{position:absolute;inset:0;background:url(assets/stadium-pitch-match.jpg) center/100% 100% no-repeat}
 .pitch .vig{position:absolute;inset:0;background:radial-gradient(120% 90% at 50% 40%,transparent 40%,rgba(0,0,0,.45) 100%);pointer-events:none}
 .pitch canvas{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
 .pitch .fx{position:absolute;inset:0;display:grid;place-items:center;pointer-events:none;z-index:3}
 .fxword{font-family:'Do Hyeon',sans-serif;font-size:46px;letter-spacing:-.02em;opacity:0;transform:scale(.6);
   text-shadow:0 8px 26px rgba(0,0,0,.7)}
 .fxword.show{animation:pop .95s cubic-bezier(.2,1.4,.4,1) both}
-.fxword.goal{color:#fff;-webkit-text-stroke:1.5px #0a7d5b}
+.fxword.goal{color:#fff;-webkit-text-stroke:0;text-shadow:0 0 2px #04140f,0 0 4px #04140f,0 5px 16px rgba(0,0,0,.85),0 0 22px rgba(16,185,129,.3)}
 .fxword.save{color:#fff;-webkit-text-stroke:0;font-size:40px;text-shadow:0 0 24px rgba(239,68,68,.85),0 6px 22px rgba(0,0,0,.75)}
 @keyframes pop{0%{opacity:0;transform:scale(.55) translateY(8px)}30%{opacity:1;transform:scale(1.06)}70%{opacity:1;transform:scale(1)}100%{opacity:0;transform:scale(1.04) translateY(-10px)}}
 .pitch-hud{position:absolute;left:8px;top:8px;right:8px;display:flex;justify-content:space-between;align-items:flex-start;z-index:2;pointer-events:none}
@@ -451,6 +451,49 @@ textarea.code{
 }
 .toast.show{opacity:1;transform:translate(-50%,0)}
 
+.fxword em{display:block;font-style:normal;font-size:15px;letter-spacing:.09em;color:#fde68a;margin-top:3px;
+  -webkit-text-stroke:0;text-shadow:0 3px 12px rgba(0,0,0,.9),0 0 16px rgba(0,0,0,.6)}
+.fxword.long{font-size:32px}
+.fxword.xlong{font-size:25px}
+
+/* ---------- shop ---------- */
+.shop-hero{position:relative;border-radius:14px;overflow:hidden;border:1px solid var(--line);padding:13px 14px;
+  background:linear-gradient(122deg,#111f36 0%,#0b1524 58%,#10241d 100%)}
+.shop-hero:after{content:"";position:absolute;right:-50px;top:-60px;width:170px;height:170px;border-radius:50%;
+  background:radial-gradient(circle,rgba(245,158,11,.18),transparent 70%)}
+.shop-hero .sh-t{font-size:9px;letter-spacing:.18em;color:var(--gold-l)}
+.shop-hero strong{display:block;font-family:'Do Hyeon',sans-serif;font-size:19px;margin-top:2px}
+.shop-hero p{font-size:11px;color:var(--muted);margin-top:3px}
+.shop-eq{display:grid;gap:6px;margin-top:10px;position:relative;z-index:1}
+.shop-eq .r{display:flex;align-items:center;gap:8px;padding:7px 9px;border-radius:10px;background:#0c1626;border:1px solid var(--line)}
+.shop-eq .r>span.k{font-size:9px;letter-spacing:.1em;color:var(--muted2);width:50px;flex:0 0 auto}
+.shop-eq .r b{font-size:11.5px;flex:1;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.shop-eq .r i{font-style:normal;font-size:8.5px;color:#8ff0c8;border:1px solid rgba(16,185,129,.35);border-radius:5px;padding:1px 5px;flex:0 0 auto}
+.shop-eq .r .sw2{width:20px;height:20px;border-radius:6px;flex:0 0 auto;display:grid;place-items:center;font-size:11px}
+.shop-grid{display:grid;grid-template-columns:1fr 1fr;gap:9px;margin-top:10px}
+.sitem{min-width:0;text-align:left;padding:9px 10px 10px;border-radius:13px;background:linear-gradient(180deg,#131f31,#0d1725);
+  border:1px solid var(--line);position:relative;overflow:hidden}
+.sitem:active{transform:scale(.985)}
+.sitem.on{border-color:rgba(16,185,129,.6);box-shadow:inset 0 0 0 1px rgba(16,185,129,.28),0 10px 24px -20px #10b981}
+.sitem .pv{height:50px;border-radius:9px;display:flex;align-items:center;justify-content:center;margin-bottom:8px;overflow:hidden;
+  background:radial-gradient(circle at 50% 130%,#103026,#0a1420 70%);border:1px solid rgba(255,255,255,.05)}
+.sitem b{display:block;font-size:12px;color:#e9f1fb;line-height:1.25}
+.sitem small{display:block;font-size:9.5px;color:var(--muted2);margin-top:2px;line-height:1.35;min-height:25px}
+.sitem .foot{display:flex;align-items:center;justify-content:space-between;gap:6px;margin-top:7px}
+.sitem .price{font-size:11.5px;color:var(--gold-l);font-weight:700;font-family:'Barlow Condensed','Pretendard',sans-serif;letter-spacing:.02em}
+.sitem .price.free{color:#8ff0c8}
+.sitem .btnx{font-size:10.5px;font-weight:700;padding:5px 9px;border-radius:7px;border:1px solid var(--line2);background:#16233a;color:#dbe8f7}
+.sitem.on .btnx{border-color:rgba(16,185,129,.45);background:rgba(16,185,129,.14);color:#a9f5d5}
+.sitem .tagon{position:absolute;top:6px;right:6px;font-size:8px;font-weight:700;padding:2px 5px;border-radius:5px;
+  background:rgba(16,185,129,.16);border:1px solid rgba(16,185,129,.4);color:#8ff0c8}
+.sw{display:flex;align-items:center;gap:5px;width:100%;padding:0 11px}
+.sw-trail{flex:1;min-width:0;display:flex;align-items:center;gap:2px;height:9px;transform:rotate(-7deg)}
+.sw-trail i{display:block;height:100%;border-radius:99px}
+.sw-ball{font-size:17px;filter:drop-shadow(0 3px 6px rgba(0,0,0,.65));flex:0 0 auto}
+.swt{font-family:'Do Hyeon',sans-serif;font-size:13.5px;color:#fff;text-align:center;line-height:1.25;padding:0 8px;
+  text-shadow:0 3px 10px rgba(0,0,0,.7),0 0 18px rgba(245,158,11,.35)}
+.shop-note{font-size:10px;color:var(--muted2);line-height:1.5;margin:12px 2px 0}
+
 /* ---------- wide ---------- */
 @media (min-width:760px){
   .view{padding:0 22px;max-width:1000px;margin:0 auto}
@@ -471,6 +514,9 @@ textarea.code{
   .sheet{left:50%;transform:translateX(-50%);right:auto;width:640px;border-radius:18px;bottom:24px;border:1px solid rgba(16,185,129,.3)}
   @keyframes up{from{transform:translate(-50%,16px);opacity:.5}to{transform:translate(-50%,0);opacity:1}}
   .reveal .pcard{width:130px}
+  .shop-grid{grid-template-columns:repeat(3,1fr)}
+  .shop-hero{display:grid;grid-template-columns:1fr 1.1fr;gap:14px;align-items:center}
+  .shop-eq{margin-top:0}
 }
 @media (max-width:359px){
   .opt b{font-size:25px;min-width:38px}
@@ -571,12 +617,16 @@ textarea.code{
             <button class="tile" id="goSquad">
               <span class="gl">👥</span><b>내 스쿼드</b><small>선발 라인업 편성</small>
             </button>
+            <button class="tile" id="goShop">
+              <span class="gl">🛍️</span><b>상점 · 로커룸</b><small>슛 이펙트 · 유니폼 · 세리머니</small>
+              <span class="badge g" id="badgeShop" style="display:none">NEW</span>
+            </button>
+            <button class="tile" id="goSettings">
+              <span class="gl">⚙️</span><b>설정 · 기록 코드</b><small>이어하기 · 사운드</small>
+            </button>
           </div>
           <div class="sec-t"><h2>약점 보강</h2><small>AI 코치 추천</small></div>
           <div class="units" id="weakList"></div>
-          <div style="display:flex;gap:8px;margin-top:12px">
-            <button class="btn ghost" id="goSettings" style="flex:1">⚙️ 설정 · 기록 코드</button>
-          </div>
         </div>
       </div>
     </section>
@@ -606,7 +656,7 @@ textarea.code{
     <section class="view" id="view-match">
       <button class="back" data-nav="lobby" id="matchQuit">‹ 경기 포기</button>
       <div class="scoreboard">
-        <div class="sb-team"><span class="dot" style="background:linear-gradient(135deg,#10b981,#0a7d5b)"></span><span id="sbName">건우 FC</span></div>
+        <div class="sb-team"><span class="dot" id="sbDot" style="background:linear-gradient(135deg,#24407c,#16264a)"></span><span id="sbName">건우 FC</span></div>
         <div class="sb-score"><b id="sbGoals">0</b><i>:</i><b id="sbConceded">0</b></div>
         <div class="sb-team"><span id="sbOpp">청라 유나이티드</span><span class="dot" style="background:linear-gradient(135deg,#64748b,#334155)"></span></div>
         <div class="sb-min"><span id="sbMin">00'</span></div>
@@ -704,10 +754,31 @@ textarea.code{
       <div class="trim" id="squadStats"></div>
       <div class="rowb">
         <button class="btn" id="autoSquad" style="flex:1">자동 편성</button>
-        <button class="btn ghost" data-nav="cards" style="flex:1">카드 도감</button>
+        <button class="btn gold" id="squadShop" style="flex:1">🎨 유니폼 바꾸기</button>
       </div>
       <div class="sec-t"><h2>보유 선수</h2><small>눌러서 배치</small></div>
       <div class="coll" id="squadCards"></div>
+    </section>
+
+    <!-- ================= SHOP ================= -->
+    <section class="view" id="view-shop">
+      <button class="back" data-nav="lobby">‹ 홈</button>
+      <div class="shop-hero">
+        <div>
+          <p class="sh-t">LOCKER ROOM</p>
+          <strong>상점 · 로커룸</strong>
+          <p>코인으로 슛 이펙트·유니폼·세리머니를 해금하세요</p>
+        </div>
+        <div class="shop-eq" id="shopEq"></div>
+      </div>
+      <div class="seg" id="shopSeg">
+        <button data-cat="shot" class="on"><b>🎇 슛 이펙트</b><em>5종</em></button>
+        <button data-cat="kit"><b>👕 유니폼</b><em>4종</em></button>
+        <button data-cat="celeb"><b>🎙️ 세리머니</b><em>4종</em></button>
+      </div>
+      <div class="shop-grid" id="shopGrid"></div>
+      <p class="shop-note">구매한 아이템은 바로 장착되고, 언제든 눌러서 바꿀 수 있어요. 코인은 경기·미션·중복 카드로 모아요.</p>
+      <button class="btn green wide" id="shopToMatch" style="margin-top:12px">장착하고 바로 슛 쏘러 가기 ⚽</button>
     </section>
 
     <!-- ================= SETTINGS ================= -->
@@ -771,12 +842,13 @@ function median(a) { if (!a.length) return 0; const s = [...a].sort((x, y) => x 
 function todayKey() { const d = new Date(); return d.getFullYear() + '-' + String(d.getMonth() + 1).padStart(2, '0') + '-' + String(d.getDate()).padStart(2, '0'); }
 
 /* ---------- store: one key per concern, saved only on user action ---------- */
-const K = { profile: 'gfc_profile', mastery: 'gfc_mastery', cards: 'gfc_cards', missions: 'gfc_missions' };
+const K = { profile: 'gfc_profile', mastery: 'gfc_mastery', cards: 'gfc_cards', missions: 'gfc_missions', shop: 'gfc_shop' };
 const DEFAULT_PROFILE = {
   name: '건우', coins: 500, xp: 0, goals: 0, shots: 0, bestCombo: 0, sound: true, parent: false,
   squad: { GK: null, LB: null, CB: null, CM: null, RM: null, ST: null }, since: 0
 };
 let P = DEFAULT_PROFILE, MA = { facts: {} }, CD = { owned: {}, opened: 0 }, MS = { date: '', goals: 0, matches: 0, combo: 0, claimed: {} };
+let SHOP = { owned: { shot: ['basic'], kit: ['navy'], celeb: ['basic'] }, eq: { shot: 'basic', kit: 'navy', celeb: 'basic' } };
 
 function readJSON(key, fallback) {
   try { const raw = localStorage.getItem(key); if (!raw) return fallback; const v = JSON.parse(raw); return (v && typeof v === 'object') ? v : fallback; }
@@ -786,13 +858,100 @@ function hydrate() {
   const p = readJSON(K.profile, null);
   if (p) { P = Object.assign({}, DEFAULT_PROFILE, p); P.squad = Object.assign({}, DEFAULT_PROFILE.squad, p.squad || {}); }
   if (!P.since) { P.since = Date.now(); }
+  hydrateShop();
   MA = readJSON(K.mastery, { facts: {} }); if (!MA.facts) MA.facts = {};
   CD = readJSON(K.cards, { owned: {}, opened: 0 }); if (!CD.owned) CD.owned = {};
   const m = readJSON(K.missions, null);
   MS = { date: todayKey(), goals: 0, matches: 0, combo: 0, claimed: {} };
   if (m && m.date === MS.date) MS = Object.assign(MS, m);
 }
+function hydrateShop() {
+  const s = readJSON(K.shop, null);
+  const base = { owned: { shot: ['basic'], kit: ['navy'], celeb: ['basic'] }, eq: { shot: 'basic', kit: 'navy', celeb: 'basic' } };
+  if (!s) { SHOP = base; return; }
+  SHOP = base;
+  ['shot', 'kit', 'celeb'].forEach(cat => {
+    const own = s.owned && Array.isArray(s.owned[cat]) ? s.owned[cat].filter(id => SHOP_DEF[cat].some(x => x.id === id)) : [];
+    const free = cat === 'kit' ? 'navy' : 'basic';
+    SHOP.owned[cat] = Array.from(new Set([free].concat(own)));
+    const eq = s.eq && s.eq[cat];
+    SHOP.eq[cat] = (eq && SHOP.owned[cat].includes(eq)) ? eq : free;
+  });
+}
+function saveShop() { try { localStorage.setItem(K.shop, JSON.stringify(SHOP)); } catch (e) {} }
 function saveP() { try { localStorage.setItem(K.profile, JSON.stringify(P)); } catch (e) {} }
+
+/* ---------- shop: shot fx · kit · celebration ---------- */
+const SHOP_DEF = {
+  shot: [
+    { id: 'basic', name: '기본 슈팅', emo: '⚽', price: 0, desc: '담백한 기본 슛', cols: ['#dbe6f4', '#93a8c4'] },
+    { id: 'flame', name: '불꽃 슛', emo: '🔥', price: 80, desc: '불꽃 트레일 · 화염 임팩트', cols: ['#fde68a', '#f97316', '#ef4444'] },
+    { id: 'bolt', name: '번개 슛', emo: '⚡', price: 150, desc: '전격 트레일 · 스파크', cols: ['#a5f3fc', '#38bdf8', '#fef08a'] },
+    { id: 'rainbow', name: '무지개 슛', emo: '🌈', price: 260, desc: '무지개 리본 궤적', cols: ['#f87171', '#fbbf24', '#4ade80', '#38bdf8'] },
+    { id: 'star', name: '골드 스타 슛', emo: '🌟', price: 500, desc: '황금 별가루 · 골드 플래시', cols: ['#fff7d6', '#fbbf24', '#f59e0b'] }
+  ],
+  kit: [
+    { id: 'navy', name: '클래식 네이비', emo: '🛡️', price: 0, desc: '기본 유니폼', js: '#24407c', sh: '#16264a', trim: '#dce8fb' },
+    { id: 'red', name: '레드 데빌스', emo: '🔴', price: 120, desc: '크림슨 저지', js: '#b3202a', sh: '#79101a', trim: '#ffd9d9' },
+    { id: 'royal', name: '로얄 블루', emo: '🔵', price: 240, desc: '클래식 로열 블루', js: '#2158d8', sh: '#143a9b', trim: '#e2ecff' },
+    { id: 'blackgold', name: '블랙 골드', emo: '👑', price: 420, desc: '엘리트 블랙 & 골드', js: '#191b23', sh: '#0d0e14', trim: '#f4c53b' }
+  ],
+  celeb: [
+    { id: 'basic', name: '기본 세리머니', emo: '🎉', price: 0, desc: 'GOAL!', text: 'GOAL!' },
+    { id: 'fire', name: '슈퍼 골', emo: '🔥', price: 60, desc: '골 세리머니 문구', text: '슈퍼 골! 🔥' },
+    { id: 'wc', name: '월클 피니시', emo: '👑', price: 150, desc: '골 세리머니 문구', text: '월클 피니시! 👑' },
+    { id: 'ace', name: '내가 바로 에이스', emo: '🏆', price: 300, desc: '골 세리머니 문구', text: '내가 바로 에이스! 🏆' }
+  ]
+};
+const SHOP_CAT = [{ id: 'shot', label: '슛 이펙트', emo: '🎇' }, { id: 'kit', label: '유니폼', emo: '👕' }, { id: 'celeb', label: '세리머니', emo: '🎙️' }];
+function shopItem(cat, id) { return (SHOP_DEF[cat] || []).find(x => x.id === id) || null; }
+function shopOwns(cat, id) { return (SHOP.owned[cat] || []).indexOf(id) >= 0; }
+function shotFx() { return SHOP.eq.shot || 'basic'; }
+function kitOf() { return shopItem('kit', SHOP.eq.kit) || SHOP_DEF.kit[0]; }
+function celebText() { const it = shopItem('celeb', SHOP.eq.celeb); return (it && it.text) || 'GOAL!'; }
+let shopCat = 'shot';
+function buyShop(cat, id) {
+  const it = shopItem(cat, id); if (!it) return;
+  if (shopOwns(cat, id)) { equipShop(cat, id); return; }
+  if ((P.coins || 0) < it.price) { Sfx.tap(); toast('코인이 부족해요 · ' + nf(it.price - (P.coins || 0)) + '개 더 필요해요'); return; }
+  P.coins -= it.price;
+  SHOP.owned[cat] = (SHOP.owned[cat] || []).concat([id]);
+  SHOP.eq[cat] = id;
+  saveP(); saveShop(); renderCoins(); renderShop(); applyKit();
+  Sfx.pack(); toast(it.name + ' 구매 완료 · 바로 장착했어요');
+}
+function equipShop(cat, id) {
+  if (!shopOwns(cat, id)) return;
+  SHOP.eq[cat] = id; saveShop(); renderShop(); applyKit(); Sfx.tap();
+}
+function applyKit() {
+  const k = kitOf();
+  const root = document.documentElement;
+  root.style.setProperty('--uni', k.js || '#24407c');
+  root.style.setProperty('--uni-d', k.sh || '#16264a');
+  root.style.setProperty('--uni-t', k.trim || '#dce8fb');
+  const dot = $('#sbDot');
+  if (dot) {
+    dot.style.background = 'linear-gradient(135deg,' + (k.js || '#24407c') + ',' + (k.sh || '#16264a') + ')';
+    dot.style.boxShadow = 'inset 0 0 0 1.5px ' + (k.trim || '#dce8fb');
+  }
+}
+function kitSwatch(it, size) {
+  const d = size || 42;
+  return '<svg viewBox="0 0 40 40" width="' + d + '" height="' + d + '" aria-hidden="true">'
+    + '<path d="M14 5l-8 4 2 8 4-1v19h16V16l4 1 2-8-8-4-3 3h-6z" fill="' + it.js + '" stroke="' + it.trim + '" stroke-width="1.6"/>'
+    + '<path d="M14 5l-3 3h6V5zM26 5l3 3h-6V5z" fill="' + it.trim + '" opacity=".85"/>'
+    + '<path d="M8 26h24" stroke="' + it.trim + '" stroke-width="1.2" opacity=".55"/></svg>';
+}
+function shotSwatch(it) {
+  const cols = it.cols || ['#dbe6f4', '#93a8c4'];
+  let bars = '';
+  for (let i = 0; i < 6; i++) {
+    const c = cols[i % cols.length];
+    bars += '<i style="flex:' + (1 + i * .28) + ';background:' + c + ';opacity:' + (.82 + i * .03).toFixed(2) + '"></i>';
+  }
+  return '<div class="sw"><div class="sw-trail">' + bars + '</div><span class="sw-ball">' + (it.emo || '⚽') + '</span></div>';
+}
 function saveMA() { try { localStorage.setItem(K.mastery, JSON.stringify(MA)); } catch (e) {} }
 function saveCD() { try { localStorage.setItem(K.cards, JSON.stringify(CD)); } catch (e) {} }
 function saveMS() { try { localStorage.setItem(K.missions, JSON.stringify(MS)); } catch (e) {} }
@@ -922,9 +1081,43 @@ const Sfx = {
 const GOAL = { l: 0.204, r: 0.789, t: 0.447, b: 0.655, kx: 0.499, ky: 0.575 };
 const BALL_POS = { x: 0.4875, y: 0.792 };
 const ZONES = [{ x: 0.3503, y: 0.499 }, { x: 0.6427, y: 0.499 }, { x: 0.3503, y: 0.603 }, { x: 0.6427, y: 0.603 }];
+/* keeper stands just in front of the goal line; height is a fraction of the pitch height */
+const GK_BASE = { x: GOAL.kx, y: 0.666, h: 0.148 };
+const GK_MAXROT = 1.16;
+/* joint tables in keeper-local units (height = 1, feet at 0,0, up = -y) */
+const GK_READY = {
+  hip: [0, -0.455], shL: [-0.132, -0.755], shR: [0.132, -0.755],
+  elL: [-0.246, -0.632], haL: [-0.292, -0.508],
+  elR: [0.246, -0.632], haR: [0.292, -0.508],
+  knL: [-0.118, -0.252], ftL: [-0.155, -0.030],
+  knR: [0.118, -0.252], ftR: [0.155, -0.030],
+  head: [0, -0.846]
+};
+const GK_DIVE = {
+  hip: [0, -0.440], shL: [-0.078, -0.745], shR: [0.082, -0.745],
+  elL: [0.012, -0.925], haL: [0.010, -1.090],
+  elR: [0.070, -0.912], haR: [0.135, -1.052],
+  knL: [-0.070, -0.275], ftL: [-0.140, -0.100],
+  knR: [0.030, -0.300], ftR: [-0.015, -0.160],
+  head: [0.012, -0.850]
+};
+const GK_REACH = (() => {
+  const hx = (GK_DIVE.haL[0] + GK_DIVE.haR[0]) / 2, hy = (GK_DIVE.haL[1] + GK_DIVE.haR[1]) / 2;
+  return { x: hx * Math.cos(GK_MAXROT) - hy * Math.sin(GK_MAXROT), y: hx * Math.sin(GK_MAXROT) + hy * Math.cos(GK_MAXROT) };
+})();
+const easeOutC = t => 1 - Math.pow(1 - t, 3);
+const easeIO = t => t < .5 ? 4 * t * t * t : 1 - Math.pow(-2 * t + 2, 3) / 2;
+function gkMix(w) {
+  const o = {};
+  for (const k in GK_READY) {
+    const a = GK_READY[k], b = GK_DIVE[k];
+    o[k] = [a[0] + (b[0] - a[0]) * w, a[1] + (b[1] - a[1]) * w];
+  }
+  return o;
+}
 const FX = {
   cv: null, ctx: null, W: 0, H: 0, dpr: 1, raf: 0, idle: false, sprite: null, restVisible: true,
-  ball: null, target: null, parts: [], ripple: null, flash: 0, streak: null, popups: [],
+  ball: null, target: null, parts: [], ripple: null, flash: 0, gk: null, tail: [], flashTint: null, popups: [],
   init() {
     this.cv = $('#fx'); if (!this.cv) return;
     this.ctx = this.cv.getContext('2d');
@@ -951,24 +1144,99 @@ const FX = {
     this.resize();
     this.restVisible = false;
     const z = ZONES[clamp(zoneIdx, 0, 3)];
+    const now = performance.now();
     this.ball = {
-      t0: performance.now(), dur: 560, rot: 0,
+      t0: now, dur: 560, rot: 0,
       from: { x: BALL_POS.x, y: BALL_POS.y }, to: { x: z.x, y: z.y }, arc: 0.095
     };
     this.target = { result, zoneIdx: zoneIdx, done: done || null, z: z };
+    this.tail = [];
+    /* keeper reaction: save = dive at the shot corner, goal = wrong way, a beat late */
+    const side = z.x >= GOAL.kx ? 1 : -1;
+    const save = result === 'save';
+    this.gk = {
+      t0: now, dir: save ? side : -side,
+      tx: save ? z.x : (2 * GOAL.kx - z.x), ty: save ? z.y : z.y + 0.02,
+      delay: save ? 0.22 : 0.40, dur: 560 * (save ? 0.78 : 0.60),
+      hold: save ? 430 : 540, rec: save ? 430 : 520
+    };
+    this.flashTint = { flame: [255, 168, 74], bolt: [126, 232, 255], rainbow: [255, 255, 255], star: [255, 214, 110] }[shotFx()] || null;
     this.ensure();
     Sfx.kick();
   },
-  burst(x, y, n, gold) {
-    const cols = gold ? ['#fbbf24', '#f59e0b', '#fde68a', '#ffffff'] : ['#10b981', '#34d9a0', '#ffffff', '#38bdf8'];
+  gkProgress(now) {
+    const k = this.gk;
+    if (!k) return 0;
+    const e = now - k.t0, d0 = k.delay * 560;
+    if (e < d0) return 0;
+    if (e < d0 + k.dur) return easeOutC((e - d0) / k.dur);
+    if (e < d0 + k.dur + k.hold) return 1;
+    if (e < d0 + k.dur + k.hold + k.rec) return 1 - easeIO((e - d0 - k.dur - k.hold) / k.rec);
+    this.gk = null;
+    return 0;
+  },
+  burst(x, y, n, kind) {
+    let cols, sh = 'rect', spd = 1;
+    if (kind === 'fire') cols = ['#fbbf24', '#f97316', '#ef4444', '#fde68a'];
+    else if (kind === 'spark') { cols = ['#ffffff', '#fff7d6', '#cfe6ff']; sh = 'dot'; spd = 1.25; }
+    else if (kind === 'bolt') cols = ['#67e8f9', '#fef08a', '#a5f3fc', '#ffffff'];
+    else if (kind === 'rainbow') cols = ['#f87171', '#fbbf24', '#4ade80', '#38bdf8', '#a78bfa'];
+    else if (kind === 'star') { cols = ['#fde68a', '#fbbf24', '#fff7d6', '#ffffff']; sh = 'star'; spd = 1.15; }
+    else if (kind === true) cols = ['#fbbf24', '#f59e0b', '#fde68a', '#ffffff'];
+    else cols = ['#10b981', '#34d9a0', '#ffffff', '#38bdf8'];
     for (let i = 0; i < n; i++) {
       this.parts.push({
         x: x + (Math.random() - .5) * 24, y: y + (Math.random() - .5) * 16,
-        vx: (Math.random() - .5) * 5.5, vy: -Math.random() * 5.2 - 1,
+        vx: (Math.random() - .5) * 5.5 * spd, vy: (-Math.random() * 5.2 - 1) * spd,
         g: 0.16 + Math.random() * .1, s: 2 + Math.random() * 4,
-        rot: Math.random() * 6, vr: (Math.random() - .5) * .4,
+        rot: Math.random() * 6, vr: (Math.random() - .5) * .4, sh: sh,
         c: cols[rnd(cols.length)], life: 1
       });
+    }
+  },
+  trail(x, y, r) {
+    const id = shotFx();
+    if (id === 'basic') return;
+    const c = this.ctx;
+    if (!this.tail) this.tail = [];
+    this.tail.push({ x: x, y: y });
+    const cap = id === 'rainbow' ? 18 : id === 'bolt' ? 13 : 11;
+    if (this.tail.length > cap) this.tail.shift();
+    if (id === 'rainbow') {
+      for (let i = 1; i < this.tail.length; i++) {
+        const a = this.tail[i - 1], b = this.tail[i], f = i / this.tail.length;
+        c.strokeStyle = 'hsla(' + (i * 22 - 20) + ',92%,62%,' + (.15 + f * .75) + ')';
+        c.lineWidth = r * (0.28 + 0.8 * f); c.lineCap = 'round';
+        c.beginPath(); c.moveTo(a.x, a.y); c.lineTo(b.x, b.y); c.stroke();
+      }
+    } else if (id === 'bolt') {
+      c.lineCap = 'round';
+      c.strokeStyle = 'rgba(56,225,255,.28)'; c.lineWidth = r * 1.15;
+      c.beginPath();
+      this.tail.forEach((p, i) => { const j = (i % 2 ? 1 : -1) * r * .5; i ? c.lineTo(p.x, p.y + j) : c.moveTo(p.x, p.y + j); });
+      c.stroke();
+      c.strokeStyle = 'rgba(255,252,190,.95)'; c.lineWidth = r * .34;
+      c.beginPath();
+      this.tail.forEach((p, i) => { const j = (i % 2 ? -1 : 1) * r * .22; i ? c.lineTo(p.x, p.y + j) : c.moveTo(p.x, p.y + j); });
+      c.stroke();
+    } else if (id === 'flame') {
+      for (let i = 1; i < this.tail.length; i++) {
+        const a = this.tail[i - 1], b = this.tail[i], f = i / this.tail.length;
+        c.strokeStyle = f > .6 ? 'rgba(253,224,120,' + (.18 + f * .55) + ')' : f > .3 ? 'rgba(249,115,22,' + (.14 + f * .5) + ')' : 'rgba(239,68,68,' + (.1 + f * .35) + ')';
+        c.lineWidth = r * (0.2 + 0.95 * f); c.lineCap = 'round';
+        c.beginPath(); c.moveTo(a.x, a.y); c.lineTo(b.x, b.y); c.stroke();
+      }
+    } else if (id === 'star') {
+      c.strokeStyle = 'rgba(255,226,150,.42)'; c.lineWidth = r * .55; c.lineCap = 'round';
+      c.beginPath();
+      this.tail.forEach((p, i) => (i ? c.lineTo(p.x, p.y) : c.moveTo(p.x, p.y)));
+      c.stroke();
+    }
+    if (this.parts.length < 230) {
+      if (id === 'flame') this.parts.push({ x: x + (Math.random() - .5) * r, y: y + (Math.random() - .5) * r, vx: (Math.random() - .5) * .9, vy: -0.6 - Math.random() * 1.1, g: -0.02, s: 2 + Math.random() * 3.2, rot: Math.random() * 6, vr: .1, c: ['#fbbf24', '#f97316', '#ef4444'][rnd(3)], life: .82, sh: 'dot' });
+      else if (id === 'bolt') this.parts.push({ x: x + (Math.random() - .5) * r * 1.6, y: y + (Math.random() - .5) * r * 1.6, vx: (Math.random() - .5) * 2.6, vy: (Math.random() - .5) * 2.6, g: 0.02, s: 1.4 + Math.random() * 2.2, rot: 0, vr: 0, c: ['#a5f3fc', '#fef08a', '#ffffff'][rnd(3)], life: .7, sh: 'dot' });
+      else if (id === 'rainbow') this.parts.push({ x: x + (Math.random() - .5) * r, y: y + (Math.random() - .5) * r, vx: (Math.random() - .5) * 1.4, vy: (Math.random() - .5) * 1.4, g: 0.03, s: 1.8 + Math.random() * 2.4, rot: Math.random() * 6, vr: .1, c: 'hsl(' + rnd(360) + ',92%,66%)', life: .75, sh: 'dot' });
+      else if (id === 'star' && Math.random() < .8) this.parts.push({ x: x + (Math.random() - .5) * r * 1.4, y: y + (Math.random() - .5) * r * 1.4, vx: (Math.random() - .5) * 1.2, vy: (Math.random() - .5) * 1.2 - .2, g: 0.04, s: 2.6 + Math.random() * 3, rot: Math.random() * 6, vr: .16, c: ['#fff7d6', '#fbbf24', '#fde68a'][rnd(3)], life: .8, sh: 'star' });
     }
   },
   tick(ts) {
@@ -978,6 +1246,8 @@ const FX = {
     const W = this.W, H = this.H, now = performance.now();
     let alive = false;
 
+    if (this.idle) { this.drawKeeper(now); alive = true; }
+
     if (this.ball) {
       const b = this.ball, p = clamp((now - b.t0) / b.dur, 0, 1);
       const e = p < .5 ? 2 * p * p : 1 - Math.pow(-2 * p + 2, 2) / 2;
@@ -985,22 +1255,24 @@ const FX = {
       const y = (b.from.y + (b.to.y - b.from.y) * e) * H - Math.sin(Math.PI * p) * H * b.arc;
       const r = W * (0.0356 - 0.0235 * e);
       b.rot += 0.22;
+      if (!b.kick) this.trail(x, y, r);
       this.drawBall(x, y, r, b.rot);
       if (p >= 1) {
         const t = this.target; this.target = null; this.ball = null;
         if (t) {
           const ix = t.z.x * W, iy = t.z.y * H;
+          const fxId = shotFx();
+          this.tail = [];
           if (t.result === 'goal') {
             this.ripple = { x: ix, y: iy, t0: now, dur: 900 };
-            this.flash = 1; this.burst(ix, iy, 64, true); this.burst(ix, iy, 26, false);
-            this.ball = { t0: now, dur: 380, rot: b.rot, from: { x: t.z.x, y: t.z.y }, to: { x: t.z.x - 0.004, y: t.z.y + 0.11 }, arc: 0 };
+            this.flash = fxId === 'star' ? 1.35 : 1; this.burst(ix, iy, fxId === 'basic' ? 64 : 52, fxId === 'basic' ? true : (fxId === 'flame' ? 'fire' : fxId)); this.burst(ix, iy, 20, 'spark');
+            this.ball = { t0: now, dur: 380, rot: b.rot, from: { x: t.z.x, y: t.z.y }, to: { x: t.z.x - 0.004, y: t.z.y + 0.11 }, arc: 0, kick: true };
             setTimeout(() => { this.ball = null; }, 380);
             this.shake();
           } else {
-            this.streak = { t0: now, dur: 420, from: { x: GOAL.kx, y: GOAL.ky }, to: { x: t.z.x, y: t.z.y } };
-            this.burst(ix, iy, 14, false);
+            this.burst(ix, iy, 16, 'spark');
             const side = t.z.x > 0.5 ? 1 : -1;
-            this.ball = { t0: now, dur: 640, rot: b.rot, from: { x: t.z.x, y: t.z.y }, to: { x: t.z.x + side * 0.30, y: t.z.y + 0.16 }, arc: 0.05 };
+            this.ball = { t0: now, dur: 640, rot: b.rot, from: { x: t.z.x, y: t.z.y }, to: { x: t.z.x + side * 0.30, y: t.z.y + 0.16 }, arc: 0.05, kick: true };
             this.shake();
           }
           if (t.done) setTimeout(t.done, t.result === 'goal' ? 320 : 520);
@@ -1014,16 +1286,12 @@ const FX = {
       if (rp < 1) { this.drawNet(rp); alive = true; } else this.ripple = null;
     }
 
-    if (this.streak) {
-      const sp = (now - this.streak.t0) / this.streak.dur;
-      if (sp < 1) { this.drawKeeper(sp); alive = true; } else this.streak = null;
-    }
-
     if (this.flash > 0) {
       const a = Math.max(0, this.flash);
+      const tint = this.flashTint || [255, 255, 255];
       const g = c.createRadialGradient(W * .5, H * .42, 10, W * .5, H * .42, W * .55);
-      g.addColorStop(0, 'rgba(255,255,255,' + (.42 * a) + ')');
-      g.addColorStop(1, 'rgba(255,255,255,0)');
+      g.addColorStop(0, 'rgba(' + tint[0] + ',' + tint[1] + ',' + tint[2] + ',' + (.34 * a) + ')');
+      g.addColorStop(1, 'rgba(' + tint[0] + ',' + tint[1] + ',' + tint[2] + ',0)');
       c.fillStyle = g; c.fillRect(0, 0, W, H);
       this.flash -= 0.045; alive = true;
     }
@@ -1032,7 +1300,14 @@ const FX = {
       this.parts.forEach(p => {
         p.vy += p.g; p.x += p.vx; p.y += p.vy; p.rot += p.vr; p.life -= 0.008;
         c.save(); c.translate(p.x, p.y); c.rotate(p.rot); c.globalAlpha = clamp(p.life, 0, 1);
-        c.fillStyle = p.c; c.fillRect(-p.s / 2, -p.s / 4, p.s, p.s * .62); c.restore();
+        c.fillStyle = p.c;
+        if (p.sh === 'dot') { c.beginPath(); c.arc(0, 0, p.s * .5, 0, 7); c.fill(); }
+        else if (p.sh === 'star') {
+          const s2 = p.s;
+          c.beginPath(); c.moveTo(0, -s2); c.lineTo(s2 * .28, -s2 * .28); c.lineTo(s2, 0); c.lineTo(s2 * .28, s2 * .28);
+          c.lineTo(0, s2); c.lineTo(-s2 * .28, s2 * .28); c.lineTo(-s2, 0); c.lineTo(-s2 * .28, -s2 * .28); c.closePath(); c.fill();
+        } else c.fillRect(-p.s / 2, -p.s / 4, p.s, p.s * .62);
+        c.restore();
       });
       this.parts = this.parts.filter(p => p.life > 0 && p.y < this.H + 40);
       alive = true;
@@ -1101,19 +1376,108 @@ const FX = {
     }
     c.restore();
   },
-  drawKeeper(p) {
-    const c = this.ctx, W = this.W, H = this.H, s = this.streak;
-    const t = Math.min(1, p * 1.7);
-    const x = (s.from.x + (s.to.x - s.from.x) * t) * W;
-    const y = (s.from.y + (s.to.y - s.from.y) * t) * H;
+  drawKeeper(now) {
+    const c = this.ctx, W = this.W, H = this.H;
+    if (!c || !W || !H) return;
+    const k = this.gk;
+    const w = this.gkProgress(now);
+    const u = GK_BASE.h * H;                    /* figure height in px */
+    const kit = kitOf();
+    const pose = gkMix(w);
+    const t = now / 1000, idle = 1 - w;
+    const sway = Math.sin(t * 1.85) * 0.011 * u * idle;
+    const bob = Math.abs(Math.sin(t * 2.35)) * 0.020 * u * idle;
+    const baseX = GK_BASE.x * W + sway;
+    const groundY = GK_BASE.y * H;
+    let bx = baseX, by = groundY - bob, rot = 0, dir = 1;
+    if (k && w > 0) {
+      dir = k.dir;
+      const endX = k.tx * W - dir * GK_REACH.x * u;
+      const endY = k.ty * H - GK_REACH.y * u;
+      bx = baseX + (endX - baseX) * w;
+      by = (groundY - bob) + (endY - (groundY - bob)) * w - Math.sin(Math.PI * w) * u * 0.13;
+      by = Math.min(by, groundY + u * 0.04);
+      rot = GK_MAXROT * w;
+    }
+    const S = u;
     c.save();
-    c.globalAlpha = 0.55 * (1 - p);
-    const g = c.createLinearGradient((s.from.x) * W, (s.from.y) * H, x, y);
-    g.addColorStop(0, 'rgba(16,185,129,0)'); g.addColorStop(1, 'rgba(52,217,160,.95)');
-    c.strokeStyle = g; c.lineWidth = W * 0.045; c.lineCap = 'round';
-    c.beginPath(); c.moveTo(s.from.x * W, s.from.y * H); c.lineTo(x, y); c.stroke();
-    c.globalAlpha = 0.35 * (1 - p); c.fillStyle = '#7bf0c4';
-    c.beginPath(); c.ellipse(x, y, W * .05, W * .028, 0, 0, 7); c.fill();
+    /* ground shadow */
+    c.globalAlpha = .26 * (1 - .5 * w); c.fillStyle = '#03130d';
+    c.beginPath(); c.ellipse(baseX, groundY + u * 0.008, u * 0.27, u * 0.052, 0, 0, 7); c.fill();
+    c.globalAlpha = 1;
+    /* soft backlight so the kit reads against the dark net */
+    c.globalAlpha = .07; c.fillStyle = '#cfe6ff';
+    c.beginPath(); c.ellipse(bx, by - u * 0.45, u * 0.46, u * 0.58, 0, 0, 7); c.fill();
+    c.globalAlpha = 1;
+
+    c.translate(bx, by); c.rotate(rot * dir); c.scale(dir, 1);
+    c.lineCap = 'round'; c.lineJoin = 'round';
+
+    const limb = (pts, wid, col) => {
+      c.strokeStyle = 'rgba(206,230,255,.22)'; c.lineWidth = wid * S + 1.6;
+      c.beginPath(); c.moveTo(pts[0][0] * S, pts[0][1] * S); for (let i = 1; i < pts.length; i++) c.lineTo(pts[i][0] * S, pts[i][1] * S); c.stroke();
+      c.strokeStyle = col; c.lineWidth = wid * S;
+      c.beginPath(); c.moveTo(pts[0][0] * S, pts[0][1] * S); for (let i = 1; i < pts.length; i++) c.lineTo(pts[i][0] * S, pts[i][1] * S); c.stroke();
+    };
+    const kneeFlex = bob / (S || 1) * 0.45;
+    const knL = [pose.knL[0], pose.knL[1] + kneeFlex], knR = [pose.knR[0], pose.knR[1] + kneeFlex];
+
+    /* legs */
+    limb([pose.hip, knL, pose.ftL], 0.105, kit.sh);
+    limb([pose.hip, knR, pose.ftR], 0.105, kit.sh);
+    /* sock band at the knee */
+    c.strokeStyle = kit.trim; c.lineWidth = S * .016; c.globalAlpha = .7;
+    [knL, knR].forEach(kn => { c.beginPath(); c.moveTo(kn[0] * S - S * .038, kn[1] * S + S * .028); c.lineTo(kn[0] * S + S * .038, kn[1] * S + S * .028); c.stroke(); });
+    c.globalAlpha = 1;
+    /* boots */
+    [[pose.ftL, -1], [pose.ftR, 1]].forEach(([ft, sd]) => {
+      c.fillStyle = '#eef4ff'; c.strokeStyle = 'rgba(150,178,212,.75)'; c.lineWidth = .8;
+      c.beginPath(); c.ellipse(ft[0] * S + sd * S * .014, ft[1] * S, S * .072, S * .036, sd * .18, 0, 7); c.fill(); c.stroke();
+    });
+    /* shorts */
+    c.fillStyle = kit.sh;
+    c.beginPath();
+    c.moveTo(-0.108 * S, -0.495 * S); c.lineTo(0.108 * S, -0.495 * S); c.lineTo(0.100 * S, -0.298 * S);
+    c.lineTo(0.014 * S, -0.298 * S); c.lineTo(0, -0.392 * S); c.lineTo(-0.014 * S, -0.298 * S);
+    c.lineTo(-0.100 * S, -0.298 * S); c.closePath(); c.fill();
+    /* torso jersey */
+    c.fillStyle = kit.js;
+    c.beginPath();
+    c.moveTo(pose.shL[0] * S, pose.shL[1] * S);
+    c.quadraticCurveTo(-0.078 * S, -0.620 * S, -0.068 * S, -0.470 * S);
+    c.lineTo(0.068 * S, -0.470 * S);
+    c.quadraticCurveTo(0.078 * S, -0.620 * S, pose.shR[0] * S, pose.shR[1] * S);
+    c.closePath(); c.fill();
+    c.strokeStyle = 'rgba(206,230,255,.20)'; c.lineWidth = 1.3; c.stroke();
+    /* light on the upper chest (stadium floodlight from above) */
+    c.globalAlpha = .10; c.fillStyle = '#ffffff';
+    c.beginPath();
+    c.moveTo(pose.shL[0] * S * .86, pose.shL[1] * S + S * .030);
+    c.quadraticCurveTo(-0.055 * S, -0.672 * S, -0.048 * S, -0.618 * S);
+    c.lineTo(0.048 * S, -0.618 * S);
+    c.quadraticCurveTo(0.055 * S, -0.672 * S, pose.shR[0] * S * .86, pose.shR[1] * S + S * .030);
+    c.closePath(); c.fill(); c.globalAlpha = 1;
+    /* shoulder trim */
+    c.strokeStyle = kit.trim; c.lineWidth = S * .026; c.globalAlpha = .85;
+    c.beginPath(); c.moveTo(pose.shL[0] * S * .95, pose.shL[1] * S + S * .014); c.lineTo(pose.shR[0] * S * .95, pose.shR[1] * S + S * .014); c.stroke();
+    c.globalAlpha = 1;
+    /* arms */
+    limb([pose.shL, pose.elL, pose.haL], 0.074, kit.js);
+    limb([pose.shR, pose.elR, pose.haR], 0.074, kit.js);
+    /* gloves */
+    [pose.haL, pose.haR].forEach(hd => {
+      c.fillStyle = '#f7faff'; c.strokeStyle = 'rgba(44,66,98,.5)'; c.lineWidth = 1;
+      c.beginPath(); c.arc(hd[0] * S, hd[1] * S, S * .058, 0, 7); c.fill(); c.stroke();
+    });
+    /* neck */
+    c.strokeStyle = '#b8815d'; c.lineWidth = S * .046;
+    c.beginPath(); c.moveTo(pose.head[0] * S, pose.head[1] * S + S * .030); c.lineTo(pose.head[0] * S, pose.head[1] * S + S * .062); c.stroke();
+    /* head + hair */
+    const hd = pose.head;
+    c.fillStyle = '#c9906a'; c.beginPath(); c.arc(hd[0] * S, hd[1] * S, S * .058, 0, 7); c.fill();
+    c.fillStyle = '#221812';
+    c.beginPath(); c.arc(hd[0] * S, hd[1] * S - S * .010, S * .059, Math.PI * 1.10, Math.PI * 1.90); c.fill();
+
     c.restore();
   },
   shake() {
@@ -1121,7 +1485,7 @@ const FX = {
     p.classList.remove('shake'); void p.offsetWidth; p.classList.add('shake');
     setTimeout(() => p.classList.remove('shake'), 460);
   },
-  reset() { this.ball = null; this.parts = []; this.ripple = null; this.streak = null; this.flash = 0; this.target = null; }};
+  reset() { this.ball = null; this.parts = []; this.ripple = null; this.gk = null; this.tail = []; this.flash = 0; this.target = null; }};
 
 /* ============================================================
    Hint sheet — array grouping + skip counting + bridging
@@ -1314,7 +1678,10 @@ function updateHUD() {
   else pc.style.display = 'none';
 }
 function showWord(txt, cls) {
-  const w = $('#fxWord'); w.textContent = txt; w.className = 'fxword ' + cls; void w.offsetWidth; w.classList.add('show');
+  const w = $('#fxWord');
+  const plain = String(txt).replace(/<[^>]*>/g, '');
+  const size = plain.length > 11 ? ' xlong' : plain.length > 7 ? ' long' : '';
+  w.innerHTML = txt; w.className = 'fxword' + size + ' ' + cls; void w.offsetWidth; w.classList.add('show');
 }
 function hideWord() { const w = $('#fxWord'); w.className = 'fxword'; w.textContent = ''; }
 function onAnswer(i, btn) {
@@ -1335,7 +1702,8 @@ function onAnswer(i, btn) {
     M.coins += gain; addCoins(gain); MS.goals++; MS.combo = Math.max(MS.combo || 0, M.streak); saveMS();
     saveP();
     FX.shoot(i, 'goal', () => {
-      Sfx.goal(); showWord(M.streak >= 3 ? M.streak + ' COMBO!' : 'GOAL!', 'goal');
+      Sfx.goal();
+      showWord(celebText() + (M.streak >= 3 ? '<em>' + M.streak + ' COMBO!</em>' : ''), 'goal');
       updateHUD();
       setTimeout(() => { M.i++; nextQ(); }, 1000);
     });
@@ -1472,6 +1840,9 @@ function renderLobby() {
   const bw = $('#badgeWeak');
   if (wk) { bw.style.display = ''; bw.textContent = wk + '약점'; bw.classList.remove('g'); } else bw.style.display = 'none';
   $('#quickSub').textContent = quickDiff === 'easy' ? '쉬움 · 2·3·5단' : quickDiff === 'weak' ? 'AI 약점 집중 · 자주 틀리는 문제부터' : '전체 2~9단 · 약점 문제 우선 출제';
+  const aff = shopAffordableCount();
+  const bs = $('#badgeShop');
+  if (bs) { bs.style.display = aff ? '' : 'none'; bs.textContent = aff ? '살 만한 ' + aff : 'NEW'; }
   renderMissions();
 
   // coach
@@ -1581,6 +1952,51 @@ function showCellDetail(key) {
     + '<div><span>정확도</span><b>' + acc + '%</b></div><div><span>평균</span><b>' + (sp ? sp + 's' : '—') + '</b></div></div>'
     + '<button class="btn green wide" id="cellTrain">이 문제 집중 훈련 (6슛)</button>';
   $('#cellTrain').onclick = () => { Sfx.tap(); startFocus(key); };
+}
+
+/* ---------- shop ---------- */
+function renderShop() {
+  const eq = $('#shopEq');
+  if (eq) {
+    const kit = kitOf();
+    const shot = shopItem('shot', SHOP.eq.shot) || SHOP_DEF.shot[0];
+    const cel = shopItem('celeb', SHOP.eq.celeb) || SHOP_DEF.celeb[0];
+    const rows = [
+      { k: '슛 이펙트', sw: '<span style="font-size:11px">' + (shot.emo || '⚽') + '</span>', nm: shot.name },
+      { k: '유니폼', sw: kitSwatch(kit, 18), nm: kit.name },
+      { k: '세리머니', sw: '<span style="font-size:11px">' + (cel.emo || '🎉') + '</span>', nm: cel.text || 'GOAL!' }
+    ];
+    eq.innerHTML = rows.map(r => '<div class="r"><span class="sw2">' + r.sw + '</span><span class="k">' + r.k + '</span><b>' + r.nm + '</b><i>장착 중</i></div>').join('');
+  }
+  $$('#shopSeg button').forEach(b => b.classList.toggle('on', b.dataset.cat === shopCat));
+  const grid = $('#shopGrid');
+  if (!grid) return;
+  const items = SHOP_DEF[shopCat] || [];
+  grid.innerHTML = items.map(it => {
+    const owned = shopOwns(shopCat, it.id), on = SHOP.eq[shopCat] === it.id;
+    let pv;
+    if (shopCat === 'kit') pv = kitSwatch(it, 40);
+    else if (shopCat === 'shot') pv = shotSwatch(it);
+    else pv = '<span class="swt">' + (it.text || 'GOAL!') + '</span>';
+    const price = owned
+      ? (on ? '' : '<span class="price free">보유</span>')
+      : (it.price ? '<span class="price">🪙 ' + nf(it.price) + '</span>' : '<span class="price free">무료</span>');
+    return '<button class="sitem' + (on ? ' on' : '') + '" data-cat="' + shopCat + '" data-id="' + it.id + '">'
+      + (on ? '<span class="tagon">ON</span>' : '')
+      + '<div class="pv">' + pv + '</div>'
+      + '<b>' + it.name + '</b>'
+      + '<small>' + (shopCat === 'celeb' ? (it.text || 'GOAL!') : (it.desc || '')) + '</small>'
+      + '<div class="foot">' + price + '<span class="btnx">' + (on ? '장착됨' : owned ? '장착' : '구매') + '</span></div>'
+      + '</button>';
+  }).join('');
+  $$('#shopGrid .sitem').forEach(el => el.onclick = () => buyShop(el.dataset.cat, el.dataset.id));
+}
+function shopAffordableCount() {
+  let n = 0;
+  ['shot', 'kit', 'celeb'].forEach(cat => (SHOP_DEF[cat] || []).forEach(it => {
+    if (!shopOwns(cat, it.id) && (P.coins || 0) >= it.price) n++;
+  }));
+  return n;
 }
 
 /* ---------- cards ---------- */
@@ -1724,7 +2140,7 @@ function openSheet(html) { $('#hintSheet').innerHTML = html; $('#hintWrap').clas
 
 /* ---------- settings ---------- */
 function makeCode() {
-  const data = { v: 1, name: P.name, coins: P.coins, xp: P.xp, goals: P.goals, shots: P.shots, combo: P.bestCombo, squad: P.squad, mastery: MA.facts, cards: CD, missions: { date: todayKey(), goals: MS.goals, matches: MS.matches, combo: MS.combo, claimed: MS.claimed } };
+  const data = { v: 1, name: P.name, coins: P.coins, xp: P.xp, goals: P.goals, shots: P.shots, combo: P.bestCombo, squad: P.squad, mastery: MA.facts, cards: CD, missions: { date: todayKey(), goals: MS.goals, matches: MS.matches, combo: MS.combo, claimed: MS.claimed }, shop: SHOP };
   const bytes = new TextEncoder().encode(JSON.stringify(data));
   let bin = ''; bytes.forEach(b => bin += String.fromCharCode(b));
   return btoa(bin);
@@ -1764,7 +2180,17 @@ function doImport() {
     CD = d.cards && d.cards.owned ? d.cards : { owned: {}, opened: 0 };
     MS = Object.assign({ date: todayKey(), goals: 0, matches: 0, combo: 0, claimed: {} }, d.missions || {});
     MS.date = todayKey();
-    saveP(); saveMA(); saveCD(); saveMS();
+    if (d.shop && d.shop.owned) {
+      SHOP = { owned: { shot: ['basic'], kit: ['navy'], celeb: ['basic'] }, eq: { shot: 'basic', kit: 'navy', celeb: 'basic' } };
+      ['shot', 'kit', 'celeb'].forEach(cat => {
+        const own = Array.isArray(d.shop.owned[cat]) ? d.shop.owned[cat].filter(id => SHOP_DEF[cat].some(x => x.id === id)) : [];
+        const free = cat === 'kit' ? 'navy' : 'basic';
+        SHOP.owned[cat] = Array.from(new Set([free].concat(own)));
+        const e2 = d.shop.eq && d.shop.eq[cat];
+        SHOP.eq[cat] = (e2 && SHOP.owned[cat].includes(e2)) ? e2 : free;
+      });
+    }
+    saveP(); saveMA(); saveCD(); saveMS(); saveShop();
     toast('기록을 불러왔어요'); Sfx.coin();
     setTimeout(() => location.reload(), 700);
   } catch (e) {
@@ -1787,6 +2213,7 @@ function nav(name) {
   else if (name === 'board') renderBoard();
   else if (name === 'cards') renderCards();
   else if (name === 'squad') renderSquad();
+  else if (name === 'shop') renderShop();
   else if (name === 'settings') renderSettings();
 }
 
@@ -1796,6 +2223,7 @@ function init() {
   FX.init();
   renderCoins();
   renderLobby();
+  applyKit();
   $('#soundBtn').textContent = P.sound ? '🔊' : '🔇';
 
   $('#backBtn').onclick = () => { Sfx.tap(); nav('lobby'); };
@@ -1804,6 +2232,10 @@ function init() {
   $('#goBoard').onclick = () => { Sfx.tap(); nav('board'); };
   $('#goCards').onclick = () => { Sfx.tap(); nav('cards'); };
   $('#goSquad').onclick = () => { Sfx.tap(); nav('squad'); };
+  $('#goShop').onclick = () => { Sfx.tap(); nav('shop'); };
+  $('#squadShop').onclick = () => { shopCat = 'kit'; Sfx.tap(); nav('shop'); };
+  $$('#shopSeg button').forEach(b => b.onclick = () => { shopCat = b.dataset.cat; Sfx.tap(); renderShop(); });
+  $('#shopToMatch').onclick = () => { Sfx.whistle(); startMatch({ diff: 'all', total: 10 }); };
   $('#goSettings').onclick = () => { Sfx.tap(); nav('settings'); };
   $('#reportBoard').onclick = () => { Sfx.tap(); nav('board'); };
 
@@ -1880,7 +2312,8 @@ function init() {
     P = Object.assign({}, DEFAULT_PROFILE, { since: Date.now() });
     MA = { facts: {} }; CD = { owned: {}, opened: 0 };
     MS = { date: todayKey(), goals: 0, matches: 0, combo: 0, claimed: {} };
-    saveP(); saveMA(); saveCD(); saveMS(); renderSettings(); renderCoins(); renderLobby();
+    SHOP = { owned: { shot: ['basic'], kit: ['navy'], celeb: ['basic'] }, eq: { shot: 'basic', kit: 'navy', celeb: 'basic' } };
+    saveP(); saveMA(); saveCD(); saveMS(); saveShop(); applyKit(); renderSettings(); renderCoins(); renderLobby();
     toast('기록을 초기화했어요');
   };
 
