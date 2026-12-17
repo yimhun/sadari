@@ -549,6 +549,136 @@ img{display:block;max-width:100%}
   .hero .name{font-size:20px}
   .lvpick button span{display:none}
 }
+/* ---------- 그림 자산(webp) ---------- */
+.furn img{width:100%;height:auto;display:block;pointer-events:none;filter:drop-shadow(0 5px 7px rgba(60,30,90,.35))}
+.furn.drag img{filter:drop-shadow(0 10px 14px rgba(60,30,90,.4))}
+.trayitem .art img{height:40px;width:auto;max-width:100%;object-fit:contain}
+.charms span img,.slotrow span img{width:100%;height:100%;object-fit:contain}
+.stickergrid .art img{height:46px;width:auto;max-width:100%;object-fit:contain}
+.stagepet{position:absolute;left:58%;bottom:3%;width:12%;max-width:64px;z-index:59;pointer-events:none}
+.stagepet img{width:100%;height:auto;filter:drop-shadow(0 6px 9px rgba(40,20,60,.35))}
+.charpet{position:absolute;left:-4px;bottom:-2px;width:46%;max-width:58px;z-index:3;pointer-events:none}
+.charpet img{width:100%;height:auto;filter:drop-shadow(0 4px 7px rgba(40,20,60,.28))}
+.petbubble{position:absolute;left:2px;bottom:100%;margin-bottom:2px;max-width:120px;font-family:var(--font-d);
+  font-size:9.5px;color:#8a6ade;background:rgba(255,255,255,.94);border-radius:11px;padding:3px 7px;
+  box-shadow:0 2px 6px rgba(60,30,90,.16);line-height:1.3}
+
+/* ---------- 마법 탭 ---------- */
+.mtabs{display:flex;gap:6px;margin-bottom:10px}
+.mtabs button{flex:1 1 0;min-width:0;display:flex;align-items:center;justify-content:center;gap:4px;
+  background:rgba(255,255,255,.16);border:1.5px solid rgba(255,255,255,.26);border-radius:14px;
+  padding:8px 4px;color:rgba(255,255,255,.85);font-family:var(--font-d);font-size:11.5px;white-space:nowrap}
+.mtabs button svg{width:15px;height:15px}
+.mtabs button.on{background:#fff;border-color:#fff;color:var(--lav-d);box-shadow:0 3px 0 rgba(45,20,75,.2)}
+.buffchip{flex:0 0 auto;display:flex;align-items:center;gap:3px;background:linear-gradient(180deg,#ffe9a8,#ffcf5c);
+  color:#8a5a10;border-radius:999px;padding:4px 9px;font-family:var(--font-d);font-size:11.5px;
+  box-shadow:0 3px 0 rgba(45,20,75,.18);white-space:nowrap}
+
+/* ---------- 마법 펫 ---------- */
+.petcard{background:var(--paper);border-radius:20px;border:1.5px solid #fff;box-shadow:var(--shadow);padding:12px 12px 13px;text-align:center}
+.petstage{position:relative;height:186px;border-radius:16px;display:grid;place-items:end center;
+  background:radial-gradient(70% 70% at 50% 22%,#fff6fb 0%,#f1e8ff 55%,#e7dcff 100%);overflow:hidden}
+.petstage::after{content:'';position:absolute;inset:0;background:radial-gradient(40% 30% at 50% 96%,rgba(255,255,255,.9),transparent 70%)}
+.petstage img{position:relative;z-index:1;height:172px;width:auto;object-fit:contain;filter:drop-shadow(0 8px 12px rgba(60,30,90,.28));animation:petbob 3.4s ease-in-out infinite}
+@keyframes petbob{0%,100%{transform:translateY(0)}50%{transform:translateY(-5px)}}
+.petstage .evobadge{position:absolute;top:8px;left:8px;z-index:2;font-family:var(--font-d);font-size:10px;color:#8a5a10;
+  background:linear-gradient(180deg,#ffe9a8,#ffcf5c);border-radius:99px;padding:2px 8px}
+.petstage .cheer{position:absolute;top:8px;right:8px;z-index:2;max-width:58%;text-align:right;font-family:var(--font-d);
+  font-size:10px;color:#8a6ade;background:rgba(255,255,255,.92);border-radius:11px;padding:3px 8px;line-height:1.3}
+.petname{font-family:var(--font-d);font-size:15px;color:#5b4a66;margin-top:9px}
+.petsub{font-size:11px;color:var(--ink2);margin-top:2px}
+.xpbar{height:9px;border-radius:99px;background:#f1eafb;overflow:hidden;margin-top:9px}
+.xpbar i{display:block;height:100%;border-radius:99px;background:linear-gradient(90deg,#c9b6f8,#ff9ecd);transition:width .35s}
+.petbtnrow{display:flex;gap:7px;margin-top:10px}
+.petbtnrow button{flex:1 1 0;min-width:0;font-family:var(--font-d);font-size:12px;padding:9px 4px;border-radius:13px;
+  background:linear-gradient(180deg,#ffb0d6,#f17bb0);color:#fff;box-shadow:0 3px 0 #d1558e;white-space:nowrap}
+.petbtnrow button.alt{background:linear-gradient(180deg,#c9b6f8,#a98cf0);box-shadow:0 3px 0 #8a6ade}
+.petbtnrow button.off{background:#ece7f2;color:#a296ad;box-shadow:0 3px 0 #d6cede}
+.petgrid{display:grid;grid-template-columns:1fr 1fr 1fr;gap:7px;margin-top:2px}
+.petmini{background:var(--paper);border-radius:16px;border:1.5px solid #fff;box-shadow:0 3px 0 rgba(84,52,124,.09);
+  padding:7px 4px 8px;text-align:center;min-width:0}
+.petmini img{height:58px;width:auto;max-width:100%;margin:0 auto;object-fit:contain}
+.petmini b{display:block;font-family:var(--font-d);font-size:10px;color:#5a4a66;font-weight:400;margin-top:4px;
+  white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.petmini .st{font-size:8.5px;font-family:var(--font-d);color:#8a6ade;margin-top:2px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.petmini.on{border-color:var(--lav);box-shadow:0 3px 0 var(--lav)}
+.petmini.locked img{filter:grayscale(.5);opacity:.75}
+
+/* ---------- 출석판 · 오늘의 수업 ---------- */
+.attboard{display:grid;grid-template-columns:repeat(7,1fr);gap:5px;margin-top:9px}
+.attday{position:relative;aspect-ratio:1/1;border-radius:11px;background:#f7f1fc;border:1.5px dashed #ded0f1;
+  display:grid;place-items:center;font-family:var(--font-d);font-size:9px;color:#b6a8c2;line-height:1.1}
+.attday.on{background:linear-gradient(160deg,#fff2fa,#f2eaff);border:1.5px solid var(--lav);color:var(--lav-d)}
+.attday.today{border:1.5px solid var(--pink);color:#ef6ba7;box-shadow:0 0 0 2px rgba(255,158,205,.35)}
+.attday.gift{border-color:var(--gold);color:#c08a1c;background:#fffaea}
+.attday.gift.on{background:linear-gradient(160deg,#fff4d6,#ffe9b0)}
+.attday .stamp{font-size:14px;line-height:1}
+.attday em{position:absolute;bottom:2px;font-style:normal;font-size:7.5px;opacity:.85}
+.qrow{display:flex;align-items:center;gap:7px;margin-top:4px}
+.qdots{flex:1 1 auto;display:flex;gap:4px;min-width:0}
+.qdots i{flex:1 1 0;height:5px;border-radius:99px;background:#f0e8fa}
+.qdots i.ok{background:var(--mint)}
+.qdots i.no{background:#ffa3b6}
+.qdots i.on{background:var(--lav)}
+.qdone{display:flex;align-items:center;gap:8px;background:linear-gradient(120deg,#fff8e3,#fff2f9);border-radius:14px;padding:10px 12px;margin-top:9px}
+
+/* ---------- 마카롱 조합실 ---------- */
+.ingrow{display:grid;grid-template-columns:repeat(4,1fr);gap:7px}
+.ingitem{background:var(--paper);border-radius:15px;border:1.5px solid #fff;box-shadow:0 3px 0 rgba(84,52,124,.09);
+  padding:6px 2px 7px;text-align:center;min-width:0}
+.ingitem img{height:36px;width:auto;max-width:100%;margin:0 auto;object-fit:contain}
+.ingitem b{display:block;font-family:var(--font-d);font-size:9.5px;color:#5a4a66;font-weight:400;margin-top:2px;
+  white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.ingitem .n{font-family:var(--font-d);font-size:11.5px;color:#c08a1c}
+.recipes{display:grid;gap:9px}
+.recipe{display:flex;gap:10px;align-items:center;background:var(--paper);border-radius:18px;border:1.5px solid #fff;
+  box-shadow:0 3px 0 rgba(84,52,124,.09);padding:10px}
+.recipe .rimg{flex:0 0 58px;width:58px;height:58px;display:grid;place-items:center}
+.recipe .rimg img{max-height:58px;max-width:58px;width:auto;object-fit:contain}
+.recipe .rbody{flex:1 1 auto;min-width:0;text-align:left}
+.recipe .rbody b{display:block;font-family:var(--font-d);font-size:13px;color:#54445f;font-weight:400}
+.recipe .eff{font-size:10px;color:var(--ink2);margin-top:1px;line-height:1.35}
+.recipe .need{display:flex;gap:4px;margin-top:5px;flex-wrap:wrap}
+.recipe .need span{font-size:9px;background:#f4eefb;border-radius:99px;padding:1px 6px;font-family:var(--font-d);color:#8a6ade}
+.recipe .need span.lack{background:#ffe9ef;color:#c05587}
+.recipe .make{flex:0 0 auto;font-family:var(--font-d);font-size:11.5px;padding:9px 11px;border-radius:12px;
+  background:linear-gradient(180deg,#ffb0d6,#f17bb0);color:#fff;box-shadow:0 3px 0 #d1558e;white-space:nowrap}
+.recipe .make:active{transform:translateY(2px);box-shadow:0 1px 0 #d1558e}
+.recipe .make.off{background:#ece7f2;color:#a296ad;box-shadow:0 3px 0 #d6cede}
+.macrow{display:flex;gap:7px;flex-wrap:wrap}
+.macrow .m{width:52px;text-align:center;background:var(--paper);border-radius:13px;border:1.5px solid #fff;
+  box-shadow:0 2px 0 rgba(84,52,124,.08);padding:4px 2px 5px}
+.macrow .m img{height:34px;width:auto;margin:0 auto;object-fit:contain}
+.macrow .m span{display:block;font-family:var(--font-d);font-size:8.5px;color:#8a6ade;margin-top:1px}
+.macrow .m.off{opacity:.35;filter:grayscale(1)}
+
+/* ---------- 포토카드 ---------- */
+.roomtools{display:flex;gap:7px;margin-top:9px}
+.roomtools button{flex:1 1 0;min-width:0;display:flex;align-items:center;justify-content:center;gap:5px;
+  font-family:var(--font-d);font-size:12px;padding:10px 6px;border-radius:13px;background:rgba(255,255,255,.94);
+  color:var(--lav-d);box-shadow:0 3px 0 rgba(90,60,130,.2)}
+.roomtools button.cam{background:linear-gradient(180deg,#ffe9a8,#ffcf5c);color:#8a5a10;box-shadow:0 3px 0 #d9a52e}
+
+@media (min-width:640px){
+  .attday{max-width:78px;justify-self:center;width:100%}
+  .attboard{gap:8px}
+}
+@media (min-width:900px){
+  .recipes{grid-template-columns:1fr 1fr}
+  .petgrid{grid-template-columns:repeat(3,1fr)}
+  .petstage{height:210px}
+  .petstage img{height:196px}
+  .ingitem img{height:46px}
+  .ingitem{padding:9px 2px 10px}
+  .ingitem b{font-size:11px}
+  .ingitem .n{font-size:13px}
+}
+@media (max-width:380px){
+  .ingrow{gap:5px}
+  .recipe .rimg{flex:0 0 48px;width:48px;height:48px}
+  .recipe .rimg img{max-height:48px;max-width:48px}
+  .recipe .make{font-size:10.5px;padding:8px 9px}
+}
 </style>
 </head>
 <body>
@@ -573,7 +703,13 @@ const ART = (() => {
     uniform: 'assets/char-uniform.png',
     dress: 'assets/char-dress.png',
     astro: 'assets/char-astro.png',
-    royal: 'assets/char-royal.png'
+    royal: 'assets/char-royal.png',
+    patissier: 'assets/char-patissier.webp',
+    sakura: 'assets/char-sakura.webp',
+    moonfairy: 'assets/char-moonfairy.webp',
+    velvet: 'assets/char-velvet.webp',
+    hanbok: 'assets/char-hanbok.webp',
+    festival: 'assets/char-festival.webp'
   };
   function char(costume, cls) {
     const src = CHARART[costume] || CHARART.uniform;
@@ -583,7 +719,12 @@ const ART = (() => {
   function charPath(costume) { return CHARART[costume] || CHARART.uniform; }
 
   /* ---------- 가구·소품 ---------- */
+  /* 그림 자산(webp, 화가풍 일러스트) — 있으면 SVG 대신 그림을 씁니다 */
+  const FURNIMG = {};
+  'sofa curtain rug table lamp plant bed stool cushion shelf mirror easel clock aquarium cabinet swing fountain canopy fireplace chandelier dollhouse telescope piano moonpond'.split(' ').forEach((k) => { FURNIMG[k] = 'assets/art/furn/' + k + '.webp'; });
+  'persian fox owl'.split(' ').forEach((k) => { FURNIMG[k] = 'assets/art/pet/' + k + '.webp'; });
   function furn(id) {
+    if (FURNIMG[id]) return '<img src="' + FURNIMG[id] + '" alt="" class="artimg" loading="lazy" decoding="async">';
     const m = {
       /* --- 기본 방 가구 --- */
       sofa: `<svg viewBox="0 0 100 80"><ellipse cx="50" cy="72" rx="40" ry="5" fill="#6b4fa8" opacity=".18"/>
@@ -888,8 +1029,30 @@ const ART = (() => {
     return m[id] || m.star;
   }
 
+  /* ---------- 마법 펫 · 재료 · 마카롱 그림 ---------- */
+  function petArt(species, stage) {
+    const s = Math.max(1, Math.min(3, stage || 1));
+    return 'assets/art/pet/' + species + s + '.webp';
+  }
+  function petImg(species, stage, cls) {
+    return '<img src="' + petArt(species, stage) + '" alt="마법 펫" class="' + (cls || 'artimg') + '" loading="lazy" decoding="async">';
+  }
+  function macArt(id) { return 'assets/art/mac/' + id + '.webp'; }
+  function macImg(id, cls) {
+    return '<img src="' + macArt(id) + '" alt="" class="' + (cls || 'artimg') + '" loading="lazy" decoding="async">';
+  }
+
   /* ---------- 액세서리 미리보기 ---------- */
+  const ACCIMG = {
+    bow: 'assets/art/acc/bow.webp', starclip: 'assets/art/acc/starclip.webp',
+    choker: 'assets/art/acc/choker.webp', glasses: 'assets/art/acc/glasses.webp',
+    wand: 'assets/art/acc/wand.webp', crown: 'assets/art/acc/crown.webp',
+    cat: 'assets/art/acc/kitten.webp', wings: 'assets/art/acc/wings.webp',
+    cape: 'assets/art/acc/cape.webp', ears: 'assets/art/acc/ears.webp',
+    halo: 'assets/art/acc/halo.webp', scepter: 'assets/art/acc/scepter.webp'
+  };
   function accArt(id) {
+    if (ACCIMG[id]) return '<img src="' + ACCIMG[id] + '" alt="" class="artimg" loading="lazy" decoding="async">';
     if (id === 'bow') return sticker('ribbon');
     if (id === 'crown') return sticker('crown');
     if (id === 'cat') return sticker('cat');
@@ -954,7 +1117,11 @@ const ART = (() => {
     crown: '<path d="M3.5 17.5 4.6 8l4 3.4L12 5l3.4 6.4 4-3.4 1.1 9.5z"/><path d="M3.5 17.5h17"/>',
     plus: '<path d="M12 5v14M5 12h14"/>',
     minus: '<path d="M5 12h14"/>',
-    trash: '<path d="M4 7h16"/><path d="M9 7V4.6h6V7"/><path d="M6 7l1 13h10l1-13"/>'
+    trash: '<path d="M4 7h16"/><path d="M9 7V4.6h6V7"/><path d="M6 7l1 13h10l1-13"/>',
+    potion: '<path d="M9.5 3.5h5"/><path d="M10.5 3.5v5.2L6.6 15a4.4 4.4 0 0 0 3.9 6.4h3a4.4 4.4 0 0 0 3.9-6.4l-3.9-6.3V3.5"/><path d="M7.6 14.4h8.8"/>',
+    paw: '<ellipse cx="7.2" cy="10" rx="1.9" ry="2.4"/><ellipse cx="12" cy="8.2" rx="1.9" ry="2.6"/><ellipse cx="16.8" cy="10" rx="1.9" ry="2.4"/><path d="M12 13.2c2.6 0 4.6 1.9 4.6 3.9 0 1.6-1.4 2.4-3 2.2-1-.1-1.6-.3-1.6-.3s-.6.2-1.6.3c-1.6.2-3-.6-3-2.2 0-2 2-3.9 4.6-3.9Z"/>',
+    camera: '<rect x="3.2" y="7.4" width="17.6" height="12.2" rx="3"/><path d="M8.6 7.4l1.3-2.6h4.2l1.3 2.6"/><circle cx="12" cy="13.2" r="3.4"/>',
+    calendar: '<rect x="3.4" y="5.4" width="17.2" height="15" rx="3"/><path d="M3.4 10.2h17.2M8 3.2v4M16 3.2v4"/><circle cx="8.6" cy="14.4" r="1"/><circle cx="12" cy="14.4" r="1"/>'
   };
   function icon(name, size) {
     const s = size || 22;
@@ -966,7 +1133,7 @@ const ART = (() => {
     return `<svg viewBox="0 0 24 24" width="${s}" height="${s}" aria-hidden="true"><path d="M12 2.4l2.9 6.7 7.2.7-5.4 5 1.6 7.1L12 18.3 5.7 21.9l1.6-7.1-5.4-5 7.2-.7z" fill="#ffcf5c" stroke="#e0a52e" stroke-width="1.4" stroke-linejoin="round"/></svg>`;
   }
 
-  return { char, charPath, furn, sticker, accArt, icon, starIcon };
+  return { char, charPath, furn, sticker, accArt, icon, starIcon, petArt, petImg, macArt, macImg, ACCIMG, FURNIMG, CHARART };
 })();
 </script>
 <script>
@@ -1601,7 +1768,13 @@ const COSTUMES = [
   { id: 'uniform', name: '아카데미 교복', price: 0, desc: '기본 교복', free: true },
   { id: 'dress', name: '별빛 파티 드레스', price: 180, desc: '은하수 드레스' },
   { id: 'astro', name: '천문학자 망토', price: 240, desc: '별자리 망토' },
-  { id: 'royal', name: '로열 매지션', price: 320, desc: '왕관과 황금 홀' }
+  { id: 'royal', name: '로열 매지션', price: 320, desc: '왕관과 황금 홀' },
+  { id: 'patissier', name: '마카롱 파티시에', price: 120, desc: '딸기 크림 앞치마' },
+  { id: 'sakura', name: '벚꽃 마법소녀', price: 160, desc: '꽃잎 리본 드레스' },
+  { id: 'moonfairy', name: '달빛 요정 망토', price: 220, desc: '은하수 망토와 날개' },
+  { id: 'velvet', name: '겨울 벨벳 마법코트', price: 280, desc: '포근한 벨벳 코트' },
+  { id: 'hanbok', name: '별빛 한복', price: 320, desc: '별 수놓은 한복' },
+  { id: 'festival', name: '별빛 축제 드레스', price: 0, desc: '7일 출석 선물', limited: true }
 ];
 const COSTUMEOF = (id) => COSTUMES.find((c) => c.id === id) || COSTUMES[0];
 
@@ -1609,11 +1782,12 @@ const COSTUMEOF = (id) => COSTUMES.find((c) => c.id === id) || COSTUMES[0];
 function F(id, name, price, desc, x, y, w) { return { id: id, kind: 'furn', name: name, price: price, desc: desc, def: { x: x, y: y, w: w } }; }
 function P(id, name, price, desc, x, y, w) { return { id: id, kind: 'pet', name: name, price: price, desc: desc, def: { x: x, y: y, w: w } }; }
 function A(id, name, price, desc) { return { id: id, kind: 'acc', name: name, price: price, desc: desc }; }
-function C(id) { const c = COSTUMEOF(id); return { id: c.id, kind: 'costume', name: c.name, price: c.price, desc: c.desc }; }
+function C(id) { const c = COSTUMEOF(id); return { id: c.id, kind: 'costume', name: c.name, price: c.price, desc: c.desc, limited: !!c.limited }; }
 
 const ITEMS = [
   /* 코스튬 */
   C('dress'), C('astro'), C('royal'),
+  C('patissier'), C('sakura'), C('moonfairy'), C('velvet'), C('hanbok'),
   /* 액세서리 */
   A('bow', '리본 머리핀', 30, '머리에 살랑'),
   A('starclip', '별빛 헤어핀', 25, '별이 반짝'),
@@ -1657,6 +1831,41 @@ const ITEMS = [
   P('fox', '별빛 여우', 150, '꼬리에 별', 30, 66, 16),
   P('owl', '올빼미', 120, '밤을 지켜요', 80, 40, 12)
 ];
+
+/* ---------- 마법 펫 (3단계 진화) ---------- */
+const PET_STAGE_XP = [0, 60, 180];
+const PET_STAGE_NAME = ['1단계 · 아기 펫', '2단계 · 수습 펫', '3단계 · 날개 달린 마법 펫'];
+const PET_STAGE_EMO = ['🥚', '✨', '🪽'];
+const PETS = [
+  { id: 'cat', name: '별빛 고양이', desc: '별가루 냄새를 잘 맡아요', note: '말랑한 발톱으로 별을 모아요',
+    lines: ['야옹! 같이 풀어 봐요', '별가루가 반짝반짝!', '한 문제 더 풀 수 있어요'] },
+  { id: 'uni', name: '달빛 유니콘', desc: '달빛을 먹고 자라요', note: '밤하늘을 달리는 걸 좋아해요',
+    lines: ['히힝! 달빛이 따뜻해요', '별빛 갈기가 반짝여요', '같이 하늘을 날아 봐요'] },
+  { id: 'owl', name: '지혜 부엉이', desc: '어려운 문제도 척척', note: '밤새 책을 읽는 똑똑이',
+    lines: ['부엉! 천천히 생각해 봐요', '머리가 맑아졌어요', '똑똑! 정답이 보여요'] }
+];
+
+/* ---------- 마카롱 재료 · 레시피 ---------- */
+const INGS = [
+  { id: 'glit', name: '별가루', art: 'ing-gilt' },
+  { id: 'cream', name: '딸기크림', art: 'ing-cream' },
+  { id: 'syrup', name: '달빛시럽', art: 'ing-syrup' },
+  { id: 'pearl', name: '슈가펄', art: 'ing-pearl' }
+];
+const INGOF = (id) => INGS.find((g) => g.id === id) || INGS[0];
+const RECIPES = [
+  { id: 'star', name: '별가루 마카롱', art: 'mac-gilt', need: { glit: 2, cream: 1 },
+    eff: '다음 5문제 별사탕 2배 부스터', kind: 'x2' },
+  { id: 'straw', name: '딸기 마카롱', art: 'mac-straw', need: { cream: 2, syrup: 1 },
+    eff: '별사탕 +30', kind: 'coin', n: 30 },
+  { id: 'moon', name: '달빛 마카롱', art: 'mac-moon', need: { syrup: 2, pearl: 1 },
+    eff: '마법 펫 애정 +40', kind: 'pet', n: 40 },
+  { id: 'rain', name: '무지개 마카롱', art: 'mac-rain', need: { pearl: 2, glit: 1 },
+    eff: '재료 4종을 각 2개씩 다시 받아요', kind: 'ing', n: 2 },
+  { id: 'uni', name: '유니콘 마카롱', art: 'mac-uni', need: { glit: 1, cream: 1, syrup: 1, pearl: 1 },
+    eff: '별사탕 +25 · 펫 애정 +25 · 수집품', kind: 'uni', n: 25 }
+];
+const RECIPEOF = (id) => RECIPES.find((r) => r.id === id);
 
 /* ---------- 스티커 ---------- */
 const STICKERS = [
@@ -3957,7 +4166,7 @@ const LVIDS = ['basic', 'mid', 'master'];
 const ui = {
   tab: 'home', unit: null, stage: 'concept', exIdx: 0, exShow: 1, pIdx: 0,
   sel: null, input: '', fb: null, hint: false, earned: 0,
-  gen: null, room: null, selFurn: null, shopFilter: 'all'
+  gen: null, room: null, selFurn: null, shopFilter: 'all', mtab: 'quest', qi: 0, cheer: ''
 };
 
 function name() { return LS.get('name', ''); }
@@ -4131,6 +4340,7 @@ function charBlock(cls) {
   const charms = ITEMS.filter((i) => i.kind === 'acc' && eq[i.id]).slice(0, 4);
   return '<div class="charbox ' + (cls || '') + '">' +
     '<div class="halo"></div><div class="bob">' + ART.char(costume()) + '</div>' +
+    petFloating('charpet') +
     (charms.length ? '<div class="charms">' + charms.map((c) => '<span>' + ART.accArt(c.id) + '</span>').join('') + '</div>' : '') +
     '</div>';
 }
@@ -4146,6 +4356,7 @@ function topHTML() {
     shop: ['꾸미기 상점', ITEMS.length + '가지 아이템 · 별사탕으로 사요'],
     room: ['내 방', '3개 공간을 오가며 꾸며요'],
     book: ['반짝이 스티커 도감', '모은 스티커 ' + STICKERS.filter((s) => hasSticker(s.id)).length + ' / ' + STICKERS.length],
+    magic: ['오늘의 마법 수업', '매일 5문제 · 7일 출석판'],
     miss: ['오답 복습 노트', '틀린 문제를 다시 풀어 봐요']
   };
   if (ui.tab === 'gen' && ui.gen) {
@@ -4153,19 +4364,23 @@ function topHTML() {
     const label = g.mode === 'retry' ? '오답 다시 풀기' : '무한 실전 도전';
     return '<button class="iconbtn" data-act="gen-quit" aria-label="나가기">' + ART.icon('back', 20) + '</button>' +
       '<div class="tt"><h1>✨ ' + label + '</h1><div class="sub">' + gu.no + '단원 ' + gu.name + ' · ' + LEVELOF(g.lv).name +
-      (g.mode === 'retry' ? ' · 틀린 문제' : ' · ' + g.round + '라운드') + '</div></div>' + starPill();
+      (g.mode === 'retry' ? ' · 틀린 문제' : ' · ' + g.round + '라운드') + '</div></div>' + buffPill() + starPill();
   }
   if (ui.tab === 'unit') {
     const u = unitOf(ui.unit);
     return '<button class="iconbtn" data-act="back" aria-label="뒤로">' + ART.icon('back', 20) + '</button>' +
-      '<div class="tt"><h1>' + u.no + '단원 · ' + u.name + '</h1><div class="sub">' + u.sub + '</div></div>' + starPill();
+      '<div class="tt"><h1>' + u.no + '단원 · ' + u.name + '</h1><div class="sub">' + u.sub + '</div></div>' + buffPill() + starPill();
+  }
+  if (ui.tab === 'magic') {
+    const t = ({ quest: ['오늘의 마법 수업', '매일 5문제 · 7일 출석판'], pet: ['마법 펫', '함께 풀면 3단계까지 진화해요'], alchemy: ['마카롱 조합실', '재료를 모아 마법 마카롱을 구워요'] })[ui.mtab || 'quest'] || ['오늘의 마법 수업', '매일 5문제 · 7일 출석판'];
+    return '<div class="tt"><h1>' + t[0] + '</h1><div class="sub">' + t[1] + '</div></div>' + buffPill() + starPill();
   }
   const m = map[ui.tab] || map.home;
-  return '<div class="tt"><h1>' + m[0] + '</h1><div class="sub">' + m[1] + '</div></div>' + starPill();
+  return '<div class="tt"><h1>' + m[0] + '</h1><div class="sub">' + m[1] + '</div></div>' + buffPill() + starPill();
 }
 function navHTML() {
   const items = [
-    ['home', '홈', 'home'], ['learn', '학습', 'book'], ['room', '내 방', 'bed'],
+    ['home', '홈', 'home'], ['learn', '학습', 'book'], ['magic', '마법', 'potion'], ['room', '내 방', 'bed'],
     ['shop', '상점', 'cart'], ['book', '도감', 'sparkle'], ['miss', '오답', 'pencil']
   ];
   const mcount = mistakes().length;
@@ -4185,6 +4400,7 @@ function navHTML() {
 function screenHTML() {
   switch (ui.tab) {
     case 'learn': return learnHTML();
+    case 'magic': return magicHTML();
     case 'unit': return unitHTML();
     case 'shop': return shopHTML();
     case 'room': return roomHTML();
@@ -4222,6 +4438,22 @@ function homeHTML() {
     '<b>오늘의 미션 · 문제 ' + missionDone + '/3</b>' +
     '<span>' + (missionDone >= 3 ? '오늘 미션 완료! 내일 또 만나요' : '문제를 3개 풀면 별사탕을 더 모아요') + '</span>' +
     '<div class="mbar"><i style="width:' + (missionDone / 3 * 100) + '%"></i></div></div></div>';
+
+  const qst = questState();
+  const qDone = qst.res.filter((x) => x === 'ok' || x === 'no').length;
+  const pid = petId();
+  h += '<div class="sec"><h2>마법 놀이터</h2><div class="line"></div><small>' + attInfo().count + '/7일 출석</small></div>';
+  h += '<div class="row">' +
+    '<button class="card tight center" data-act="mgo" data-arg="quest" style="margin-bottom:10px;flex:1 1 0;min-width:0">' +
+    '<div style="font-family:var(--font-d);font-size:12.5px;color:#c08a1c">오늘의 수업</div>' +
+    '<div style="font-size:10.5px;color:#a294ad;margin-top:2px">' + qDone + ' / 5 완료</div></button>' +
+    '<button class="card tight center" data-act="mgo" data-arg="pet" style="margin-bottom:10px;flex:1 1 0;min-width:0">' +
+    '<div style="font-family:var(--font-d);font-size:12.5px;color:#8a6ade">마법 펫</div>' +
+    '<div style="font-size:10.5px;color:#a294ad;margin-top:2px">' + (pid ? petOf(pid).name + ' ' + petStage(pid) + '단계' : '펫 고르기') + '</div></button>' +
+    '<button class="card tight center" data-act="mgo" data-arg="alchemy" style="margin-bottom:10px;flex:1 1 0;min-width:0">' +
+    '<div style="font-family:var(--font-d);font-size:12.5px;color:#ef6ba7">조합실</div>' +
+    '<div style="font-size:10.5px;color:#a294ad;margin-top:2px">재료 ' + invTotal() + '개</div></button>' +
+    '</div>';
 
   const allDone = UNITS.every((u) => prog(u.id).done);
   h += '<button class="unitcard" data-act="unit" data-arg="' + next.id + '" style="background:linear-gradient(120deg,#fff3fa,#f3ecff)">' +
@@ -4504,6 +4736,7 @@ function shopCard(it) {
   const can = coin() >= it.price;
   let btn;
   if (own) btn = '<button class="buy owned" data-act="gotoshop" data-arg="' + it.id + '">보유 중 ✓</button>';
+  else if (it.limited) btn = '<button class="buy short" data-act="short" data-arg="' + it.id + '">7일 출석 선물</button>';
   else if (can) btn = '<button class="buy" data-act="buy" data-arg="' + it.id + '">' + fmt(it.price) + ' ★ 사기</button>';
   else btn = '<button class="buy short" data-act="short" data-arg="' + it.id + '">' + fmt(it.price) + ' ★</button>';
   return '<div class="shopitem' + (it.kind === 'costume' ? ' k-costume' : '') + '"><div class="art">' + itemArt(it) + '</div><b>' + it.name + '</b>' +
@@ -4530,6 +4763,7 @@ function roomHTML() {
       ART.furn(it.id) + '<span class="tag">' + it.name + '</span></button>';
   });
   main += '<div class="stagechar">' + ART.char(costume()) + '</div>';
+  if (petId()) main += '<div class="stagepet">' + ART.petImg(petId(), petStage(petId())) + '</div>';
   main += '</div>';
 
   if (ui.selFurn && placedIn(rid, ui.selFurn)) {
@@ -4541,6 +4775,9 @@ function roomHTML() {
   } else {
     main += '<p class="roomhint">가구를 끌어서 옮기고, 살짝 눌러 크기를 바꿔요</p>';
   }
+  main += '<div class="roomtools">' +
+    '<button class="cam" data-act="photocard">' + ART.icon('camera', 15) + ' 포토카드 저장</button>' +
+    '<button data-act="tab" data-arg="magic">' + ART.icon('paw', 15) + ' 마법 펫</button></div>';
 
   let h = '';
   const furns = ITEMS.filter((i) => (i.kind === 'furn' || i.kind === 'pet') && owned(i.id));
@@ -4565,8 +4802,8 @@ function roomHTML() {
     const on = costume() === c.id;
     return '<button class="costitem' + (on ? ' on' : '') + (own ? '' : ' locked') + '" data-act="' + (own ? 'wear' : 'short') + '" data-arg="' + c.id + '">' +
       '<div class="pic">' + ART.char(c.id) + '</div><b>' + c.name + '</b>' +
-      '<div class="st">' + (on ? '입고 있어요' : (own ? '입어 보기' : fmt(c.price) + ' ★')) + '</div>' +
-      (own ? '' : '<span class="lock">🔒 상점</span>') + '</button>';
+      '<div class="st">' + (on ? '입고 있어요' : (own ? '입어 보기' : (c.limited ? '7일 출석 선물' : fmt(c.price) + ' ★'))) + '</div>' +
+      (own ? '' : '<span class="lock">' + (c.limited ? '🎁 출석' : '🔒 상점') + '</span>') + '</button>';
   }).join('') + '</div>';
 
   const accs = ITEMS.filter((i) => i.kind === 'acc' && owned(i.id));
@@ -4631,7 +4868,9 @@ function missHTML() {
 /* ============================================================
    동작
    ============================================================ */
-function go(tab) { ui.tab = tab; ui.fb = null; ui.sel = null; ui.input = ''; ui.hint = false; render(); $('#scroll').scrollTop = 0; }
+function go(tab) { ui.tab = tab; ui.fb = null; ui.sel = null; ui.input = ''; ui.hint = false;
+  if (tab === 'magic') { ui.mtab = ui.mtab || 'quest'; if (ui.mtab === 'quest') ui.qi = questOpenIdx(questState()); }
+  render(); $('#scroll').scrollTop = 0; }
 
 function openUnit(id) {
   ui.tab = 'unit'; ui.unit = id;
@@ -4664,6 +4903,7 @@ function submitAnswer() {
       if (!pr.done) { pr.done = true; gain += 40; }
     }
     setProg(u.id, pr);
+    gain = afterCorrect(gain);
     addCoin(gain);
     ui.earned += gain;
     sparkle(12);
@@ -4751,6 +4991,7 @@ function genSubmit() {
     g.res[g.idx] = 'ok';
     gain = base;
     if (g.streak % 3 === 0) { bonus = 3; gain += 3; }
+    gain = afterCorrect(gain);
     addCoin(gain);
     const st = curStreak() + 1;
     LS.set('stat.streak', st);
@@ -4955,7 +5196,7 @@ document.addEventListener('click', (ev) => {
   if (kp) {
     const k = kp.dataset.kp;
     if (k === 'del') ui.input = ui.input.slice(0, -1);
-    else if (k === 'go') { if (ui.tab === 'gen') genSubmit(); else submitAnswer(); return; }
+    else if (k === 'go') { if (ui.tab === 'gen') genSubmit(); else if (ui.tab === 'magic') questSubmit(); else submitAnswer(); return; }
     else if (ui.input.length < 16) ui.input += k;
     const d = document.getElementById('kpdisp');
     if (d) { d.textContent = ui.input === '' ? '수를 적어 보세요' : ui.input; d.className = 'kp-display' + (ui.input === '' ? ' empty' : ''); }
@@ -4998,7 +5239,40 @@ document.addEventListener('click', (ev) => {
     if (tip) tip.remove();
     return;
   }
-  if (act === 'submit') { if (ui.tab === 'gen') genSubmit(); else submitAnswer(); return; }
+  if (act === 'submit') { if (ui.tab === 'gen') genSubmit(); else if (ui.tab === 'magic') questSubmit(); else submitAnswer(); return; }
+  if (act === 'qnext') { questNext(); return; }
+  if (act === 'mtab') {
+    ui.mtab = arg; ui.fb = null; ui.sel = null; ui.input = ''; ui.hint = false; ui.cheer = '';
+    if (arg === 'quest') ui.qi = questOpenIdx(questState());
+    render(); $('#scroll').scrollTop = 0; return;
+  }
+  if (act === 'petsel') {
+    const pid = arg;
+    if (!PETS.some((p) => p.id === pid)) return;
+    LS.set('pet.active', pid);
+    LS.set('pet.seen.' + pid, 1);
+    if (!LS.get('pet.xp.' + pid, null)) LS.set('pet.xp.' + pid, 0);
+    ui.cheer = '';
+    toast('「' + petOf(pid).name + '」와(과) 함께하게 됐어요!');
+    sparkle(10);
+    render(); return;
+  }
+  if (act === 'petfeed') {
+    const pid = petId();
+    if (!pid) { toast('먼저 마법 펫을 골라 주세요'); return; }
+    if (petStage(pid) >= 3) { toast('이미 3단계! 더 이상 자라지 않아요'); return; }
+    if (coin() < 10) { toast('별사탕이 조금 더 필요해요. 문제를 풀어 모아요!'); return; }
+    addCoin(-10);
+    const ev = addPetXp(25);
+    ui.cheer = petCheerLine(pid);
+    render();
+    if (ev && ev.evolved) checkPetEvolve(ev);
+    else toast('별사탕을 줬어요! 펫 애정 +25');
+    return;
+  }
+  if (act === 'make') { makeMacaron(arg); return; }
+  if (act === 'mgo') { ui.mtab = arg || 'quest'; ui.fb = null; ui.sel = null; ui.input = ''; ui.hint = false; ui.cheer = ''; go('magic'); return; }
+  if (act === 'photocard') { photocardSave(); return; }
   if (act === 'hint') { ui.hint = true; render(); return; }
   if (act === 'next') {
     ui.pIdx++; ui.fb = null; ui.sel = null; ui.input = ''; ui.hint = false;
@@ -5159,14 +5433,551 @@ function fitHeight() {
 window.addEventListener('resize', fitHeight);
 if (window.visualViewport) window.visualViewport.addEventListener('resize', fitHeight);
 
+/* ============================================================
+   마법 놀이터 — 오늘의 수업·출석판 · 마법 펫 · 마카롱 조합실 · 포토카드
+   ============================================================ */
+const MAGIC_TABS = [['quest', '오늘의 수업', 'calendar'], ['pet', '마법 펫', 'paw'], ['alchemy', '조합실', 'potion']];
+
+/* ---------- 공통: 별사탕 2배 부스터 ---------- */
+function buffX2() { return Math.max(0, Number(LS.get('buff.x2', 0)) || 0); }
+function buffPill() { const n = buffX2(); return n > 0 ? '<div class="buffchip">2배 ×' + n + '</div>' : ''; }
+
+/* ---------- 마법 펫 ---------- */
+function petId() {
+  const v = LS.get('pet.active', '');
+  return PETS.some((p) => p.id === v) ? v : '';
+}
+function petOf(id) { return PETS.find((p) => p.id === id) || PETS[0]; }
+function petXp(id) { return Math.max(0, Number(LS.get('pet.xp.' + id, 0)) || 0); }
+function petStageOf(xp) { return xp >= PET_STAGE_XP[2] ? 3 : (xp >= PET_STAGE_XP[1] ? 2 : 1); }
+function petStage(id) { return petStageOf(petXp(id)); }
+function petXpPct(id) {
+  const xp = petXp(id), st = petStageOf(xp);
+  if (st >= 3) return 100;
+  const lo = PET_STAGE_XP[st - 1], hi = PET_STAGE_XP[st];
+  return Math.max(0, Math.min(100, Math.round((xp - lo) / (hi - lo) * 100)));
+}
+function petToNext(id) {
+  const st = petStage(id);
+  return st >= 3 ? 0 : Math.max(0, PET_STAGE_XP[st] - petXp(id));
+}
+function petCheerLine(id) {
+  const p = petOf(id), st = petStage(id);
+  const pool = p.lines;
+  return pool[Math.min(st - 1, pool.length - 1)];
+}
+function addPetXp(n) {
+  const id = petId();
+  if (!id || !n) return null;
+  const before = petStage(id);
+  const xp = Math.min(360, petXp(id) + n);
+  LS.set('pet.xp.' + id, xp);
+  const after = petStageOf(xp);
+  return { evolved: after > before, stage: after, name: petOf(id).name, id: id };
+}
+function checkPetEvolve(ev) {
+  if (!ev || !ev.evolved) return;
+  toast('🎉 ' + ev.name + '이(가) ' + PET_STAGE_NAME[ev.stage - 1] + '로 진화했어요!');
+  sparkle(18, true);
+  sound(true);
+}
+function petFloating(cls) {
+  const id = petId();
+  if (!id) return '';
+  return '<div class="' + (cls || 'charpet') + '">' + ART.petImg(id, petStage(id)) + '</div>';
+}
+
+/* ---------- 재료·마카롱 ---------- */
+function invOf(id) { return Math.max(0, Number(LS.get('inv.' + id, 0)) || 0); }
+function addInv(id, n) { LS.set('inv.' + id, Math.max(0, invOf(id) + n)); }
+function invTotal() { return INGS.reduce((a, g) => a + invOf(g.id), 0); }
+function dropIngredient(n) {
+  const got = [];
+  for (let i = 0; i < (n || 1); i++) {
+    const g = INGS[Math.floor(Math.random() * INGS.length)];
+    addInv(g.id, 1);
+    got.push(g);
+  }
+  return got;
+}
+function macCount(id) { return Math.max(0, Number(LS.get('mx.' + id, 0)) || 0); }
+function canMake(r) { return Object.keys(r.need).every((k) => invOf(k) >= r.need[k]); }
+
+/* ---------- 정답 뒤 공통 보상 훅 ---------- */
+function afterCorrect(base) {
+  let gain = Math.max(0, Number(base) || 0);
+  if (buffX2() > 0) { LS.set('buff.x2', buffX2() - 1); gain = gain * 2; }
+  dropIngredient(1);
+  checkPetEvolve(addPetXp(3));
+  return gain;
+}
+
+/* ---------- 7일 출석판 ---------- */
+function attInfo() {
+  return { count: Math.max(0, Math.min(7, Number(LS.get('att.count', 0)) || 0)), last: LS.get('att.last', ''), cycle: Number(LS.get('att.cycle', 0)) || 0 };
+}
+function attTouch() {
+  const t = todayKey();
+  const a = attInfo();
+  if (a.last === t) return null;
+  let count = a.count;
+  if (count >= 7) count = 0;
+  count += 1;
+  const out = { day: count, gift: false, coin: 5, newOutfit: false };
+  if (count >= 7) {
+    out.gift = true;
+    if (!ownedCostume('festival')) { LS.set('own.festival', 1); out.newOutfit = true; }
+    else { addCoin(60); out.extra = 60; }
+    addCoin(80);
+    LS.set('att.cycle', a.cycle + 1);
+  }
+  addCoin(5);
+  LS.set('att.count', count);
+  LS.set('att.last', t);
+  return out;
+}
+function attBoardHTML() {
+  const a = attInfo();
+  const t = todayKey();
+  let h = '<div class="attboard">';
+  for (let i = 1; i <= 7; i++) {
+    const on = i <= a.count;
+    const today = (i === a.count && a.last === t);
+    const gift = i === 7;
+    const mark = on ? (gift ? '🎁' : '★') : '☆';
+    h += '<div class="attday' + (on ? ' on' : '') + (today ? ' today' : '') + (gift ? ' gift' : '') + '">' +
+      '<span class="stamp">' + mark + '</span>' +
+      '<em>' + i + '일</em></div>';
+  }
+  h += '</div>';
+  return h;
+}
+
+/* ---------- 오늘의 마법 수업 ---------- */
+function questEnsure() {
+  const d = todayKey();
+  if (LS.get('quest.date', null) === d && Array.isArray(LS.get('quest.list', null))) return;
+  const seed = Math.floor(Date.now() / 86400000);
+  const u = UNITS[seed % UNITS.length];
+  const lv = (seed % 2 === 0) ? 'mid' : 'basic';
+  const list = GEN.make(u.id, 5, lv).map((p) => storedOf(Object.assign({}, p, { uid: u.id, lv: lv })));
+  LS.set('quest.date', d);
+  LS.set('quest.uid', u.id);
+  LS.set('quest.lv', lv);
+  LS.set('quest.list', list);
+  LS.set('quest.res', [null, null, null, null, null]);
+  LS.set('quest.reward', false);
+  ui.qi = 0;
+  ui.fb = null; ui.sel = null; ui.input = ''; ui.hint = false;
+}
+function questState() {
+  questEnsure();
+  return {
+    list: LS.get('quest.list', []) || [],
+    res: LS.get('quest.res', [null, null, null, null, null]) || [null, null, null, null, null],
+    uid: LS.get('quest.uid', 'u1'),
+    lv: LS.get('quest.lv', 'mid'),
+    reward: !!LS.get('quest.reward', false)
+  };
+}
+function questSolved() { return questState().res.filter((x) => x === 'ok').length; }
+function questOpenIdx(st) {
+  let i = 0;
+  while (i < 5 && st.res[i]) i++;
+  return Math.min(i, 4);
+}
+function questSubmit() {
+  const st = questState();
+  const i = ui.qi;
+  const p = st.list[i];
+  if (!p || ui.fb) return;
+  if (p.type === 'choice' && ui.sel === null) return;
+  if (p.type === 'input' && ui.input === '') return;
+  const ok = p.type === 'choice' ? ui.sel === p.ans : Number(ui.input) === Number(p.ans);
+  const res = st.res.slice();
+  if (ok) {
+    res[i] = 'ok';
+    const gain = afterCorrect(LEVELOF(st.lv).coin);
+    addCoin(gain);
+    const cs = curStreak() + 1;
+    LS.set('stat.streak', cs);
+    if (cs > bestStreak()) LS.set('stat.best', cs);
+    trackDaily();
+    ui.fb = { ok: true, coin: gain, bonus: false };
+    sparkle(10);
+  } else {
+    res[i] = 'no';
+    LS.set('stat.streak', 0);
+    ui.fb = { ok: false, coin: 0, bonus: false };
+  }
+  LS.set('quest.res', res);
+  sound(ok);
+  ui.hint = false;
+  const all = res.every((x) => x === 'ok' || x === 'no');
+  if (all && !st.reward) {
+    LS.set('quest.reward', true);
+    addCoin(40);
+    dropIngredient(3);
+    checkPetEvolve(addPetXp(15));
+    const okN = res.filter((x) => x === 'ok').length;
+    setTimeout(() => {
+      toast('오늘의 수업 완료! 별사탕 +40 ★ · 재료 3개');
+      sparkle(16, true);
+      checkStickers();
+      render();
+    }, 420);
+    ui.qi = 4;
+  }
+  checkStickers();
+  render();
+  setTimeout(() => { const el = document.querySelector('.fb'); if (el) el.scrollIntoView({ block: 'nearest', behavior: 'smooth' }); }, 60);
+}
+function questNext() {
+  const st = questState();
+  ui.fb = null; ui.sel = null; ui.input = ''; ui.hint = false;
+  ui.qi = questOpenIdx(st);
+  render();
+  const c = document.querySelector('.qhead'); if (c) c.scrollIntoView({ block: 'start' });
+}
+function questHTML() {
+  const st = questState();
+  const u = unitOf(st.uid) || UNITS[0];
+  const okN = st.res.filter((x) => x === 'ok').length;
+  const noN = st.res.filter((x) => x === 'no').length;
+  const all = st.res.every((x) => x === 'ok' || x === 'no');
+  const coinR = 40;
+
+  let h = '<div class="card tight" style="background:linear-gradient(120deg,#fff8e3,#fff2f9)">' +
+    '<div style="display:flex;align-items:center;gap:9px">' +
+    '<div style="flex:0 0 34px;width:34px;height:34px;border-radius:12px;display:grid;place-items:center;background:linear-gradient(150deg,#ffd166,#ffb020);color:#fff">' + ART.icon('calendar', 18) + '</div>' +
+    '<div style="flex:1 1 auto;min-width:0"><div style="font-family:var(--font-d);font-size:13.5px;color:#a9781c">7일 출석판 · ' + attInfo().count + '/7일</div>' +
+    '<div class="small">' + (attInfo().count >= 7 ? '7일 완성! 내일부터 새 출석판이 시작돼요' : '매일 들어오면 도장이 찍혀요. 7일째엔 한정 코스튬!') + '</div></div></div>' +
+    attBoardHTML() +
+    '</div>';
+
+  const idx0 = Math.min(ui.qi, 4);
+  const idx = (!ui.fb && st.res[idx0] && !all) ? questOpenIdx(st) : idx0;
+  const p = st.list[idx];
+  h += '<div class="sec"><h2>오늘의 마법 수업</h2><div class="line"></div><small>' + u.no + '단원 · ' + LEVELOF(st.lv).name + '</small></div>';
+  h += '<div class="qhead"><span class="qnum">' + (idx + 1) + ' / 5</span><div class="qdots">' +
+    st.res.map((r, i) => '<i class="' + (r === 'ok' ? 'ok' : r === 'no' ? 'no' : (i === idx ? 'on' : '')) + '"></i>').join('') +
+    '</div></div>';
+  h += '<div class="card">';
+
+  if (all) {
+    h += '<div style="text-align:center;padding:6px 0 2px">' +
+      '<div style="font-family:var(--font-d);font-size:18px;color:#6b4fa8">' + (okN === 5 ? '오늘의 수업 모두 정답!' : '오늘의 수업 완료!') + '</div>' +
+      '<p class="small" style="margin-top:5px">5문제 중 <b>' + okN + '문제</b>를 맞혔어요. 별사탕 +' + coinR + ' ★ · 재료 3개를 받았어요.</p>' +
+      (noN ? '<p class="small" style="margin-top:4px;color:#c07a90">틀린 문제는 내일 다시 만나요!</p>' : '') +
+      '</div>';
+    h += '<button class="btn lav mt12" data-act="tab" data-arg="learn">배움의 탑에서 더 풀기</button>';
+    h += '<button class="btn ghost mt8" data-act="mtab" data-arg="alchemy">마카롱 조합실 가기</button>';
+    h += '</div>';
+    return h;
+  }
+
+  h += '<div class="qtext">' + p.q + '</div>';
+  if (p.sub) h += '<div class="qsub">' + p.sub + '</div>';
+  if (p.svg) h += '<div class="svg-wrap qfig">' + p.svg + '</div>';
+  if (p.type === 'choice') {
+    h += '<div class="choices">' + p.options.map((o, i) => {
+      let cls = 'choice';
+      if (ui.fb) {
+        if (i === p.ans) cls += ' ok';
+        else if (i === ui.sel) cls += ' no';
+        else cls += ' dim';
+      } else if (ui.sel === i) cls += ' sel';
+      return '<button class="' + cls + '" data-act="pick" data-arg="' + i + '"><span class="k">' + 'ABCD'[i] + '</span><span class="tx"' + (String(o).length > 12 ? ' style="font-size:12.5px"' : '') + '>' + o + '</span></button>';
+    }).join('') + '</div>';
+    if (!ui.fb) {
+      h += '<button class="btn mt12" data-act="submit"' + (ui.sel === null ? ' disabled' : '') + '>정답 확인</button>';
+      if (ui.sel === null) h += '<p class="small center" style="margin-top:7px">답을 하나 골라 주세요</p>';
+    }
+  } else {
+    h += padHTML();
+  }
+  if (!ui.fb) {
+    if (!ui.hint) h += '<button class="hintbtn" data-act="hint">' + ART.starIcon(13) + ' 힌트 보기</button>';
+    else h += hintHTML(p);
+  }
+  if (ui.fb) h += fbHTML(p, ui.fb, 'qnext', idx < 4 ? '다음 문제' : '오늘 수업 마치기');
+  h += '</div>';
+  return h;
+}
+
+/* ---------- 마법 펫 화면 ---------- */
+function petHTML() {
+  const id = petId();
+  let h = '';
+  if (!id) {
+    h += '<div class="card center" style="background:linear-gradient(160deg,#fff8fd,#f1f9ff)">' +
+      '<div style="font-family:var(--font-d);font-size:16px;color:#6b4fa8">마법 펫을 골라 주세요</div>' +
+      '<p class="small mt8">함께 문제를 풀면 애정이 쌓여 3단계까지 진화해요.<br>별사탕을 주면 더 빨리 자라요.</p></div>';
+  } else {
+    const p = petOf(id), st = petStage(id), xp = petXp(id), pct = petXpPct(id);
+    const cheer = ui.cheer || petCheerLine(id);
+    h += '<div class="petcard"><div class="petstage">' +
+      '<span class="evobadge">' + PET_STAGE_NAME[st - 1] + '</span>' +
+      '<span class="cheer">' + cheer + '</span>' +
+      ART.petImg(id, st) + '</div>' +
+      '<div class="petname">' + p.name + '</div>' +
+      '<div class="petsub">' + p.desc + ' · 애정 ' + xp + '</div>' +
+      '<div class="xpbar"><i style="width:' + pct + '%"></i></div>' +
+      '<div class="small" style="margin-top:5px;color:#a294ad">' +
+      (st >= 3 ? '3단계 완성! 최고의 마법 친구예요' : '다음 진화까지 애정 ' + petToNext(id) + ' 더') + '</div>' +
+      '<div class="petbtnrow">' +
+      '<button class="' + (coin() >= 10 && st < 3 ? '' : 'off') + '" data-act="petfeed">별사탕 10 ★ 주기</button>' +
+      '<button class="alt" data-act="mtab" data-arg="alchemy">마카롱 주기</button>' +
+      '</div></div>';
+  }
+  h += '<div class="sec"><h2>함께할 펫</h2><div class="line"></div><small>3종</small></div>';
+  h += '<div class="petgrid">' + PETS.map((p) => {
+    const st = petStage(p.id), on = p.id === id;
+    return '<button class="petmini' + (on ? ' on' : '') + '" data-act="petsel" data-arg="' + p.id + '">' +
+      ART.petImg(p.id, st) + '<b>' + p.name + '</b>' +
+      '<div class="st">' + (on ? '함께하는 중' : PET_STAGE_EMO[st - 1] + ' ' + st + '단계') + '</div></button>';
+  }).join('') + '</div>';
+  h += '<p class="small center" style="margin-top:10px;color:rgba(255,255,255,.65)">문제를 1개 맞힐 때마다 애정 +3 · 마카롱으로도 애정을 줄 수 있어요</p>';
+  return h;
+}
+
+/* ---------- 마카롱 조합실 ---------- */
+function alchemyHTML() {
+  let h = '<div class="card tight"><div style="font-family:var(--font-d);font-size:13px;color:#6b4fa8;margin-bottom:2px">내 재료</div>' +
+    '<div class="small" style="margin-bottom:8px">문제를 맞히면 재료가 하나씩 떨어져요</div>' +
+    '<div class="ingrow">' + INGS.map((g) => '<div class="ingitem">' + ART.macImg(g.art) + '<b>' + g.name + '</b><div class="n">' + invOf(g.id) + '개</div></div>').join('') + '</div></div>';
+
+  if (buffX2() > 0) {
+    h += '<div class="qdone" style="background:linear-gradient(120deg,#fff4d6,#ffe9b0)">' +
+      '<div style="flex:0 0 26px">' + ART.starIcon(26) + '</div>' +
+      '<div style="flex:1 1 auto;min-width:0;font-family:var(--font-d);font-size:12px;color:#8a5a10">별사탕 2배 부스터 사용 중 · 남은 문제 ' + buffX2() + '개</div></div>';
+  }
+
+  h += '<div class="sec"><h2>마법 마카롱 레시피</h2><div class="line"></div><small>5가지</small></div>';
+  h += '<div class="recipes">' + RECIPES.map((r) => {
+    const ok = canMake(r);
+    const need = Object.keys(r.need).map((k) => {
+      const have = invOf(k), want = r.need[k];
+      return '<span class="' + (have >= want ? '' : 'lack') + '">' + INGOF(k).name + ' ' + have + '/' + want + '</span>';
+    }).join('');
+    return '<div class="recipe"><div class="rimg">' + ART.macImg(r.art) + '</div>' +
+      '<div class="rbody"><b>' + r.name + '</b><div class="eff">' + r.eff + '</div><div class="need">' + need + '</div></div>' +
+      '<button class="make' + (ok ? '' : ' off') + '" data-act="make" data-arg="' + r.id + '">' + (ok ? '만들기' : '재료 부족') + '</button></div>';
+  }).join('') + '</div>';
+
+  const made = RECIPES.filter((r) => macCount(r.id) > 0);
+  h += '<div class="sec"><h2>구운 마카롱 컬렉션</h2><div class="line"></div><small>' + made.length + ' / ' + RECIPES.length + '종</small></div>';
+  h += '<div class="macrow">' + RECIPES.map((r) => {
+    const n = macCount(r.id);
+    return '<div class="m' + (n ? '' : ' off') + '">' + ART.macImg(r.art) + '<span>' + (n ? n + '개' : '???') + '</span></div>';
+  }).join('') + '</div>';
+  h += '<p class="small center" style="margin-top:10px;color:rgba(255,255,255,.65)">같은 마카롱을 여러 번 구우면 기록이 쌓여요</p>';
+  return h;
+}
+function makeMacaron(rid) {
+  const r = RECIPEOF(rid);
+  if (!r) return;
+  if (!canMake(r)) { toast('재료가 조금 더 필요해요. 문제를 풀어 모아요!'); return; }
+  Object.keys(r.need).forEach((k) => addInv(k, -r.need[k]));
+  LS.set('mx.' + r.id, macCount(r.id) + 1);
+  let msg = '「' + r.name + '」 완성!';
+  if (r.kind === 'x2') { LS.set('buff.x2', buffX2() + 5); msg += ' 별사탕 2배 ×5'; }
+  else if (r.kind === 'coin') { addCoin(r.n); msg += ' 별사탕 +' + r.n; }
+  else if (r.kind === 'pet') {
+    if (petId()) { checkPetEvolve(addPetXp(r.n)); msg += ' 펫 애정 +' + r.n; }
+    else msg += ' 먼저 마법 펫을 골라 주세요';
+  }
+  else if (r.kind === 'ing') { INGS.forEach((g) => addInv(g.id, r.n)); msg += ' 재료 +' + r.n + '씩'; }
+  else if (r.kind === 'uni') {
+    const first = !LS.get('mx.first.uni', false);
+    addCoin(first ? 50 : r.n);
+    LS.set('mx.first.uni', true);
+    if (petId()) checkPetEvolve(addPetXp(25));
+    msg += first ? ' 첫 유니콘 마카롱! 별사탕 +50' : ' 별사탕 +' + r.n;
+  }
+  sound(true);
+  sparkle(14);
+  checkStickers();
+  render();
+  toast(msg);
+}
+
+/* ---------- 마법 탭 ---------- */
+function magicHTML() {
+  const cur = ui.mtab || 'quest';
+  let h = '<div class="mtabs">' + MAGIC_TABS.map(([k, label, ic]) =>
+    '<button class="' + (cur === k ? 'on' : '') + '" data-act="mtab" data-arg="' + k + '">' + ART.icon(ic, 15) + label + '</button>').join('') + '</div>';
+  if (cur === 'pet') h += petHTML();
+  else if (cur === 'alchemy') h += alchemyHTML();
+  else h += questHTML();
+  return h;
+}
+
+/* ---------- 포토카드 ---------- */
+function loadImg(src) {
+  return new Promise((res, rej) => {
+    const im = new Image();
+    im.onload = () => res(im);
+    im.onerror = () => rej(new Error('load ' + src));
+    im.src = src;
+  });
+}
+function rrect(ctx, x, y, w, h, r) {
+  ctx.beginPath();
+  ctx.moveTo(x + r, y);
+  ctx.arcTo(x + w, y, x + w, y + h, r);
+  ctx.arcTo(x + w, y + h, x, y + h, r);
+  ctx.arcTo(x, y + h, x, y, r);
+  ctx.arcTo(x, y, x + w, y, r);
+  ctx.closePath();
+}
+async function photocardSave() {
+  const rid = roomCur();
+  const room = ROOMOF(rid);
+  const W = 900, H = 1130;
+  const cv = document.createElement('canvas');
+  cv.width = W; cv.height = H;
+  const ctx = cv.getContext('2d');
+  const bg = ctx.createLinearGradient(0, 0, W, H);
+  bg.addColorStop(0, '#fff4fb'); bg.addColorStop(0.5, '#f5eeff'); bg.addColorStop(1, '#eaf7ff');
+  ctx.fillStyle = bg; ctx.fillRect(0, 0, W, H);
+
+  const SX = 56, SY = 158, SW = W - SX * 2, SH = Math.round(SW * 2 / 3);
+  try {
+    const roomImg = await loadImg(room.bg);
+    ctx.save();
+    rrect(ctx, SX, SY, SW, SH, 34);
+    ctx.clip();
+    const sc = Math.max(SW / roomImg.width, SH / roomImg.height);
+    const dw = roomImg.width * sc, dh = roomImg.height * sc;
+    ctx.drawImage(roomImg, SX + (SW - dw) / 2, SY + (SH - dh) / 2, dw, dh);
+    const placed = ITEMS.filter((i) => (i.kind === 'furn' || i.kind === 'pet') && placedIn(rid, i.id))
+      .map((it) => ({ it: it, pos: roomPos(rid, it.id) }))
+      .sort((a, b) => a.pos.y - b.pos.y);
+    for (const p of placed) {
+      try {
+        const im = await loadImg(ART.FURNIMG[p.it.id]);
+        const w = p.pos.w / 100 * SW;
+        const h = w * (im.height / im.width);
+        ctx.drawImage(im, SX + p.pos.x / 100 * SW, SY + p.pos.y / 100 * SH, w, h);
+      } catch (e) {}
+    }
+    const pid = petId();
+    if (pid) {
+      try {
+        const pim = await loadImg(ART.petArt(pid, petStage(pid)));
+        const pw = SW * 0.13;
+        ctx.drawImage(pim, SX + SW * 0.63, SY + SH - pw * (pim.height / pim.width) - SH * 0.02, pw, pw * (pim.height / pim.width));
+      } catch (e) {}
+    }
+    try {
+      const cim = await loadImg(ART.charPath(costume()));
+      const cw = SW * 0.24;
+      const ch = cw * (cim.height / cim.width);
+      ctx.drawImage(cim, SX + SW - SW * 0.02 - cw, SY + SH - SH * 0.01 - ch, cw, ch);
+    } catch (e) {}
+    ctx.restore();
+    ctx.strokeStyle = 'rgba(255,255,255,.95)'; ctx.lineWidth = 7;
+    rrect(ctx, SX, SY, SW, SH, 34); ctx.stroke();
+    ctx.strokeStyle = 'rgba(203,165,240,.85)'; ctx.lineWidth = 3;
+    rrect(ctx, SX - 5, SY - 5, SW + 10, SH + 10, 38); ctx.stroke();
+    photocardText(ctx, W, H, rid, room);
+    await photocardDownload(cv, 'room');
+  } catch (e) {
+    ctx.setTransform(1, 0, 0, 1, 0, 0);
+    ctx.clearRect(0, 0, W, H);
+    ctx.fillStyle = bg; ctx.fillRect(0, 0, W, H);
+    photocardText(ctx, W, H, rid, room);
+    try { await photocardDownload(cv, 'text'); }
+    catch (e2) { toast('포토카드를 만들지 못했어요. 잠시 뒤 다시 해 볼까요?'); }
+  }
+}
+function photocardText(ctx, W, H, rid, room) {
+  ctx.save();
+  ctx.textAlign = 'center';
+  ctx.fillStyle = '#ffcf5c';
+  ctx.font = '30px serif';
+  ctx.fillText('✦', 84, 94);
+  ctx.fillText('✧', W - 84, 94);
+  ctx.fillStyle = '#8a6ade';
+  ctx.font = "34px Jua, 'Apple SD Gothic Neo', sans-serif";
+  ctx.fillText('별빛 마카롱 마법학교', W / 2, 104);
+  ctx.font = "22px Jua, 'Apple SD Gothic Neo', sans-serif";
+  ctx.fillStyle = '#b09cc6';
+  ctx.fillText('내 방 포토카드', W / 2, 138);
+
+  const nm = name() || '마법사';
+  ctx.fillStyle = '#6b4fa8';
+  ctx.font = "30px Jua, 'Apple SD Gothic Neo', sans-serif";
+  ctx.fillText(room.name, W / 2, 735);
+  ctx.fillStyle = '#8d7c9b';
+  ctx.font = "24px Jua, 'Apple SD Gothic Neo', sans-serif";
+  ctx.fillText(nm + ' 마법사 · ' + todayKey(), W / 2, 777);
+
+  const placed = ITEMS.filter((i) => (i.kind === 'furn' || i.kind === 'pet') && placedIn(rid, i.id)).length;
+  const arr = [['별사탕', fmt(coin()) + ' ★'], ['푼 문제', String(solvedTotal() + genTotalAll())], ['방 가구', placed + '개']];
+  const bw = (W - 160) / 3;
+  arr.forEach(([label, v], i) => {
+    const x = 80 + bw * i + bw / 2;
+    ctx.fillStyle = 'rgba(255,255,255,.9)';
+    rrect(ctx, 80 + bw * i + 8, 812, bw - 16, 92, 22); ctx.fill();
+    ctx.fillStyle = '#c08a1c';
+    ctx.font = "24px Jua, 'Apple SD Gothic Neo', sans-serif";
+    ctx.fillText(v, x, 856);
+    ctx.fillStyle = '#a294ad';
+    ctx.font = "18px Jua, 'Apple SD Gothic Neo', sans-serif";
+    ctx.fillText(label, x, 886);
+  });
+  ctx.fillStyle = '#c9b6f8';
+  ctx.font = "20px Jua, 'Apple SD Gothic Neo', sans-serif";
+  ctx.fillText('★ 별빛 마카롱 수학 4-1 ★', W / 2, 1008);
+  ctx.restore();
+  ctx.strokeStyle = 'rgba(203,165,240,.9)'; ctx.lineWidth = 8;
+  rrect(ctx, 16, 16, W - 32, H - 32, 42); ctx.stroke();
+  ctx.strokeStyle = 'rgba(255,255,255,.9)'; ctx.lineWidth = 3;
+  rrect(ctx, 30, 30, W - 60, H - 60, 32); ctx.stroke();
+}
+function photocardDownload(cv, tag) {
+  return new Promise((res, rej) => {
+    cv.toBlob((blob) => {
+      if (!blob) { rej(new Error('no blob')); return; }
+      try {
+        const url = URL.createObjectURL(blob);
+        const a = document.createElement('a');
+        a.href = url;
+        a.download = '별빛마카롱-포토카드-' + todayKey() + '.png';
+        a.rel = 'noopener';
+        document.body.appendChild(a);
+        a.click();
+        setTimeout(() => { URL.revokeObjectURL(url); a.remove(); }, 20000);
+        toast(tag === 'room' ? '포토카드를 저장했어요! 공유 창에서 저장하거나 보내세요' : '포토카드를 만들었어요 (사진은 담지 못했어요)');
+        res(true);
+      } catch (e) { rej(e); }
+    }, 'image/png');
+  });
+}
+
 /* ---------- 부팅 ---------- */
 migrate();
 ui.room = roomCur();
+const attToday = attTouch();
 makeStars();
 fitHeight();
 render();
+if (attToday) {
+  setTimeout(() => {
+    if (attToday.gift) {
+      toast('🎁 7일 출석 완성! ' + (attToday.newOutfit ? '한정 코스튬 「별빛 축제 드레스」를 받았어요' : '별사탕을 받았어요'));
+      sparkle(18, true);
+    } else {
+      toast('출석 도장! ' + attToday.day + '일째 · 별사탕 +5 ★');
+    }
+  }, 900);
+}
 if (!name()) showCover(false);
-window.__APP = { ui, LS, render, checkStickers, prog, setProg, coin, addCoin, genStart, roomCur, ROOMS };
+window.__APP = { ui, LS, render, checkStickers, prog, setProg, coin, addCoin, genStart, roomCur, ROOMS,
+  petId, petOf, petStage, petXp, addPetXp, invOf, addInv, INGS, RECIPES, makeMacaron, buffX2, attInfo, attBoardHTML,
+  questState, questEnsure, petArt: ART.petArt, photocardSave, COSTUMES, ITEMS };
 })();
 </script>
 </body>
